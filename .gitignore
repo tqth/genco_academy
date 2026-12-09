@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.astro/
+.env
+.env.*
+.taste-skill/
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
+build/
+.react-router/
+__pycache__/
+*.db
+.venv/
+!.env.example
+.claude/skills/

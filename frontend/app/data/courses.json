@@ -1,0 +1,6640 @@
+{
+ "tracks": {
+  "tu-duy": "Tư duy qua trò chơi",
+  "game": "Làm game",
+  "robotics": "Robot",
+  "web-app": "Web và app",
+  "lap-trinh": "Viết code",
+  "ai": "AI",
+  "luyen-thi": "Luyện thi",
+  "du-an": "Dự án cuối cấp"
+ },
+ "pricePerSession": {
+  "1": 150000,
+  "2": 180000,
+  "3": 220000
+ },
+ "classFormats": [
+  {
+   "id": "nhom-5",
+   "name": "Lớp tiêu chuẩn",
+   "size": "Tối đa 5 bạn",
+   "line": "Học cùng bạn, làm dự án theo nhóm nhỏ. Học phí thấp nhất.",
+   "pricePerSession": {
+    "1": 150000,
+    "2": 180000,
+    "3": 220000
+   }
+  },
+  {
+   "id": "1-2",
+   "name": "Lớp 1 kèm 2",
+   "size": "2 bạn, 1 giáo viên",
+   "line": "Hai bạn học chung, ví dụ anh chị em hoặc bạn thân.",
+   "pricePerSession": {
+    "1": 240000,
+    "2": 290000,
+    "3": 350000
+   }
+  },
+  {
+   "id": "1-1",
+   "name": "Lớp 1 kèm 1",
+   "size": "1 bạn, 1 giáo viên",
+   "line": "Giáo viên kèm riêng, đi theo tốc độ của con.",
+   "pricePerSession": {
+    "1": 360000,
+    "2": 430000,
+    "3": 530000
+   }
+  }
+ ],
+ "courses": [
+  {
+   "code": "1.1",
+   "slug": "lop-1-lap-trinh-khong-can-may-unplugged",
+   "name": "Lập trình không cần máy (Unplugged)",
+   "grade": 1,
+   "level": 1,
+   "kind": "can-ban",
+   "kind_label": "Căn bản",
+   "track": "tu-duy",
+   "track_label": "Tư duy qua trò chơi",
+   "sessions": 8,
+   "sessions_note": "8",
+   "prerequisite": "Không",
+   "prerequisite_slugs": [],
+   "recommended": "",
+   "objective": "Hiểu lệnh, thứ tự, lặp lại và sửa lỗi qua trò chơi vận động, chưa dùng máy tính.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Đưa thỏ về nhà"
+    },
+    {
+     "no": 2,
+     "name": "Trò chơi robot người"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Thuật toán là các bước làm việc theo thứ tự",
+     "practice": "Xếp thẻ tranh các bước đánh răng, mặc áo",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Lệnh mũi tên: tiến, rẽ trái, rẽ phải",
+     "practice": "Chơi \"robot người\" trên thảm ô vuông",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "Tìm lỗi và sửa lỗi trong dãy lệnh",
+     "practice": "Đoán vì sao \"robot\" đi sai, đổi một thẻ cho đúng",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "🛠️ Project ①: Đưa thỏ về nhà",
+     "practice": "Tự đặt thẻ lệnh đưa bạn thỏ qua thảm về đích",
+     "is_project": true
+    },
+    {
+     "no": "5",
+     "content": "Lặp lại: một việc làm nhiều lần",
+     "practice": "Điệu nhảy lặp lại; vẽ hàng rào lặp mẫu",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "Viết gọn dãy lệnh bằng vòng lặp",
+     "practice": "Thay 4 thẻ \"tiến\" bằng thẻ \"lặp 4 lần\"",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "Sự kiện: khi có tín hiệu thì làm",
+     "practice": "Trò \"khi cô vỗ tay thì nhảy, khi cô giơ thẻ đỏ thì dừng\"",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "🛠️ Project ②: Trò chơi robot người",
+     "practice": "Nhóm tự thiết kế đường đi có lặp và tín hiệu, chơi cho bố mẹ xem",
+     "is_project": true
+    }
+   ],
+   "price": 1200000,
+   "prices": {
+    "nhom-5": 1200000,
+    "1-2": 1920000,
+    "1-1": 2880000
+   }
+  },
+  {
+   "code": "1.2",
+   "slug": "lop-1-robot-nhi-bee-bot",
+   "name": "Robot nhí Bee-Bot",
+   "grade": 1,
+   "level": 1,
+   "kind": "van-dung",
+   "kind_label": "Vận dụng",
+   "track": "robotics",
+   "track_label": "Robot",
+   "sessions": 8,
+   "sessions_note": "8",
+   "prerequisite": "Không",
+   "prerequisite_slugs": [],
+   "recommended": "",
+   "objective": "Lập kế hoạch đường đi, nhập chuỗi lệnh cho robot, đếm bước và sửa lỗi.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Bee-Bot đi chợ"
+    },
+    {
+     "no": 2,
+     "name": "Mê cung của Bee-Bot"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Làm quen Bee-Bot: nút tiến, lùi, GO",
+     "practice": "Cho Bee-Bot đi thẳng đến bông hoa",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Quay trái, quay phải tại chỗ",
+     "practice": "Bee-Bot rẽ để đến ô có quả táo",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "Xóa lệnh cũ trước khi nhập lệnh mới",
+     "practice": "Trò chơi \"xóa – nhập – chạy\" theo cặp",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "Lên kế hoạch bằng thẻ lệnh trước khi bấm",
+     "practice": "Đặt thẻ cạnh thảm rồi mới nhập vào robot",
+     "is_project": false
+    },
+    {
+     "no": "5",
+     "content": "🛠️ Project ①: Bee-Bot đi chợ",
+     "practice": "Ghé 3 gian hàng theo thứ tự trên thảm",
+     "is_project": true
+    },
+    {
+     "no": "6",
+     "content": "Đếm bước để đo đường dài",
+     "practice": "So sánh hai đường, đường nào ít bước hơn",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "Tìm lỗi khi robot đi sai",
+     "practice": "Chạy thử, đánh dấu chỗ sai, sửa một lệnh",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "🛠️ Project ②: Mê cung của Bee-Bot",
+     "practice": "Nhóm tự dựng mê cung bằng khối gỗ, đổi mê cung cho nhóm khác giải",
+     "is_project": true
+    }
+   ],
+   "price": 1200000,
+   "prices": {
+    "nhom-5": 1200000,
+    "1-2": 1920000,
+    "1-1": 2880000
+   }
+  },
+  {
+   "code": "1.3",
+   "slug": "lop-1-ke-chuyen-voi-scratchjr",
+   "name": "Kể chuyện với ScratchJr",
+   "grade": 1,
+   "level": 1,
+   "kind": "can-ban",
+   "kind_label": "Căn bản",
+   "track": "tu-duy",
+   "track_label": "Tư duy qua trò chơi",
+   "sessions": 10,
+   "sessions_note": "10",
+   "prerequisite": "Không",
+   "prerequisite_slugs": [],
+   "recommended": "",
+   "objective": "Ghép khối lệnh bằng hình để nhân vật di chuyển, nói, lặp lại và kể một câu chuyện nhiều cảnh.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Con vật tự giới thiệu"
+    },
+    {
+     "no": 2,
+     "name": "Truyện cổ tích của em"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Làm quen máy tính bảng và ScratchJr: chọn nhân vật, nền",
+     "practice": "Đặt mèo vào khu vườn",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Khối di chuyển và cờ xanh bắt đầu",
+     "practice": "Mèo chạy từ trái sang phải khi bấm cờ",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "Khối nói: bong bóng lời thoại",
+     "practice": "Mèo chào và nói tên mình",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "🛠️ Project ①: Con vật tự giới thiệu",
+     "practice": "Chọn một con vật, cho nó đi ra và tự giới thiệu",
+     "is_project": true
+    },
+    {
+     "no": "5",
+     "content": "Phóng to, thu nhỏ, ẩn và hiện",
+     "practice": "Bóng bay to dần rồi biến mất",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "Khối lặp lại",
+     "practice": "Cá bơi qua lại nhiều lần",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "Chạm vào nhân vật thì làm gì",
+     "practice": "Chạm vào gà thì gà kêu và nhảy",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "Nhiều trang: chuyển cảnh",
+     "practice": "Truyện có 2 cảnh: nhà và công viên",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "🛠️ Project ②: Truyện cổ tích của em – dựng cảnh",
+     "practice": "Chọn truyện (Rùa và Thỏ…), vẽ 3 cảnh",
+     "is_project": true
+    },
+    {
+     "no": "10",
+     "content": "🛠️ Project ② (tiếp) – lồng tiếng",
+     "practice": "Thu âm lời thoại, chiếu truyện cho cả lớp",
+     "is_project": true
+    }
+   ],
+   "price": 1500000,
+   "prices": {
+    "nhom-5": 1500000,
+    "1-2": 2400000,
+    "1-1": 3600000
+   }
+  },
+  {
+   "code": "1.4",
+   "slug": "lop-1-code-org-course-a",
+   "name": "Code.org Course A",
+   "grade": 1,
+   "level": 1,
+   "kind": "can-ban",
+   "kind_label": "Căn bản",
+   "track": "tu-duy",
+   "track_label": "Tư duy qua trò chơi",
+   "sessions": 8,
+   "sessions_note": "8",
+   "prerequisite": "Không",
+   "prerequisite_slugs": [],
+   "recommended": "",
+   "objective": "Tập dùng chuột, chuỗi lệnh, vòng lặp và sự kiện qua các màn chơi Code.org dành cho lớp mẫu giáo – lớp 1.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Đường đến kho báu"
+    },
+    {
+     "no": 2,
+     "name": "Tấm thiệp động"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Dùng chuột: nhấn, kéo, thả",
+     "practice": "Trò chơi kéo thả của Code.org",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Chuỗi lệnh: các bước theo thứ tự",
+     "practice": "Đưa nhân vật đến đích bằng các khối mũi tên",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "Sửa lỗi chương trình",
+     "practice": "Màn chơi có lỗi sẵn, tìm và sửa",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "🛠️ Project ①: Đường đến kho báu",
+     "practice": "Vẽ bản đồ kho báu trên giấy rồi làm màn chơi tương tự",
+     "is_project": true
+    },
+    {
+     "no": "5",
+     "content": "Vòng lặp trong Code.org",
+     "practice": "Màn chơi lặp lại để đi xa",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "Sự kiện: khi nhấn thì làm",
+     "practice": "Làm một trò chơi bấm vào nhân vật",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "Ghép sự kiện với vòng lặp",
+     "practice": "Bấm vào nhân vật thì nó nhảy liên tục 5 lần",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "🛠️ Project ②: Tấm thiệp động",
+     "practice": "Thiệp chúc mừng có nhân vật chuyển động, tặng người thân",
+     "is_project": true
+    }
+   ],
+   "price": 1200000,
+   "prices": {
+    "nhom-5": 1200000,
+    "1-2": 1920000,
+    "1-1": 2880000
+   }
+  },
+  {
+   "code": "2.1",
+   "slug": "lop-2-scratchjr-nang-cao",
+   "name": "ScratchJr nâng cao",
+   "grade": 2,
+   "level": 1,
+   "kind": "van-dung",
+   "kind_label": "Vận dụng",
+   "track": "tu-duy",
+   "track_label": "Tư duy qua trò chơi",
+   "sessions": 10,
+   "sessions_note": "10",
+   "prerequisite": "Kể chuyện với ScratchJr",
+   "prerequisite_slugs": [
+    "lop-1-ke-chuyen-voi-scratchjr"
+   ],
+   "recommended": "",
+   "objective": "Phối hợp nhiều nhân vật bằng tin nhắn, tốc độ, lặp mãi; làm trò chơi nhỏ đầu tiên.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Cuộc đua rùa và thỏ"
+    },
+    {
+     "no": 2,
+     "name": "Trò chơi bắt bóng"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Ôn tập: di chuyển, nói, lặp",
+     "practice": "Nhân vật chạy vòng quanh sân",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Tốc độ: chậm, vừa, nhanh",
+     "practice": "Rùa và thỏ chạy thi với hai tốc độ",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "Lặp mãi mãi",
+     "practice": "Mây trôi không ngừng trên trời",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "🛠️ Project ①: Cuộc đua rùa và thỏ",
+     "practice": "Hai nhân vật đua, nói câu kết khi về đích",
+     "is_project": true
+    },
+    {
+     "no": "5",
+     "content": "Gửi tin nhắn giữa hai nhân vật",
+     "practice": "Gà gáy xong thì mặt trời mọc",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "Nhận tin nhắn để nói chuyện theo lượt",
+     "practice": "Hai bạn hỏi – đáp 3 câu",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "Chạm vào nhau thì làm gì",
+     "practice": "Bóng chạm khung thành thì reo \"Vào\"",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "Tự vẽ nhân vật và nền",
+     "practice": "Vẽ chính mình làm nhân vật",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "🛠️ Project ②: Trò chơi bắt bóng – thiết kế",
+     "practice": "Vẽ nhân vật, nền, viết luật chơi bằng tranh",
+     "is_project": true
+    },
+    {
+     "no": "10",
+     "content": "🛠️ Project ② (tiếp) – lập trình",
+     "practice": "Hoàn thiện trò chơi, mời bạn chơi thử",
+     "is_project": true
+    }
+   ],
+   "price": 1500000,
+   "prices": {
+    "nhom-5": 1500000,
+    "1-2": 2400000,
+    "1-1": 3600000
+   }
+  },
+  {
+   "code": "2.2",
+   "slug": "lop-2-lego-wedo-2-0-spike-essential",
+   "name": "LEGO WeDo 2.0 / Spike Essential",
+   "grade": 2,
+   "level": 1,
+   "kind": "van-dung",
+   "kind_label": "Vận dụng",
+   "track": "robotics",
+   "track_label": "Robot",
+   "sessions": 12,
+   "sessions_note": "12",
+   "prerequisite": "Không",
+   "prerequisite_slugs": [],
+   "recommended": "",
+   "objective": "Lắp mô hình có động cơ, điều khiển bằng khối lệnh hình, dùng cảm biến đơn giản.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Đu quay công viên"
+    },
+    {
+     "no": 2,
+     "name": "Vườn thú LEGO"
+    },
+    {
+     "no": 3,
+     "name": "Xe đua tí hon"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Làm quen bộ LEGO: chi tiết, động cơ, hub",
+     "practice": "Lắp quạt gió đơn giản",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Khối lệnh bật và tắt động cơ",
+     "practice": "Quạt quay rồi dừng",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "Chiều quay và tốc độ động cơ",
+     "practice": "Quạt quay ngược, nhanh, chậm",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "🛠️ Project ①: Đu quay công viên",
+     "practice": "Lắp đu quay, lập trình quay và dừng",
+     "is_project": true
+    },
+    {
+     "no": "5",
+     "content": "Đèn và âm thanh trên hub",
+     "practice": "Đèn đổi màu, phát tiếng kêu",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "Cảm biến màu: nhận ra màu",
+     "practice": "Đưa khối đỏ thì robot kêu",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "Cảm biến chuyển động: phát hiện tay",
+     "practice": "Đưa tay lại gần thì cá sấu ngậm miệng",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "Chờ đến khi cảm biến thấy",
+     "practice": "Cửa tự mở khi có người đến",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "🛠️ Project ②: Vườn thú LEGO",
+     "practice": "Con vật tự động phản ứng khi có người lại gần",
+     "is_project": true
+    },
+    {
+     "no": "10",
+     "content": "Bánh răng: to – nhỏ, nhanh – chậm",
+     "practice": "Thử đổi bánh răng, so tốc độ",
+     "is_project": false
+    },
+    {
+     "no": "11",
+     "content": "🛠️ Project ③: Xe đua tí hon – lắp ráp",
+     "practice": "Lắp xe dùng bánh răng tăng tốc",
+     "is_project": true
+    },
+    {
+     "no": "12",
+     "content": "🛠️ Project ③ (tiếp) – đua xe",
+     "practice": "Lập trình, đua, trình diễn cho phụ huynh",
+     "is_project": true
+    }
+   ],
+   "price": 1800000,
+   "prices": {
+    "nhom-5": 1800000,
+    "1-2": 2880000,
+    "1-1": 4320000
+   }
+  },
+  {
+   "code": "2.3",
+   "slug": "lop-2-lam-quen-scratch",
+   "name": "Làm quen Scratch",
+   "grade": 2,
+   "level": 1,
+   "kind": "can-ban",
+   "kind_label": "Căn bản",
+   "track": "tu-duy",
+   "track_label": "Tư duy qua trò chơi",
+   "sessions": 10,
+   "sessions_note": "10",
+   "prerequisite": "Không (khuyến khích đã học ScratchJr)",
+   "prerequisite_slugs": [],
+   "recommended": "",
+   "objective": "Chuyển sang Scratch trên máy tính: sprite, sự kiện, chuyển động, lặp, âm thanh.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Giới thiệu bản thân"
+    },
+    {
+     "no": 2,
+     "name": "Ban nhạc tí hon"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Màn hình Scratch: sân khấu, sprite, khối lệnh",
+     "practice": "Chọn sprite và phông nền",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Khi bấm cờ xanh; đi tới, xoay",
+     "practice": "Mèo đi và quay lại",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "Nói và đợi",
+     "practice": "Mèo kể chuyện ngắn 3 câu",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "🛠️ Project ①: Giới thiệu bản thân",
+     "practice": "Sprite nói tên, tuổi, sở thích",
+     "is_project": true
+    },
+    {
+     "no": "5",
+     "content": "Đổi trang phục để tạo chuyển động",
+     "practice": "Nhân vật bước đi",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "Lặp lại",
+     "practice": "Nhân vật nhảy 10 lần",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "Âm thanh: phát âm thanh, thu âm",
+     "practice": "Lồng tiếng cho nhân vật",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "Khi bấm vào sprite",
+     "practice": "Bấm vào trống thì trống kêu",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "🛠️ Project ②: Ban nhạc tí hon – dựng",
+     "practice": "4 nhạc cụ, mỗi cái một sprite",
+     "is_project": true
+    },
+    {
+     "no": "10",
+     "content": "🛠️ Project ② (tiếp) – chơi nhạc",
+     "practice": "Bấm để chơi, biểu diễn một bài ngắn",
+     "is_project": true
+    }
+   ],
+   "price": 1500000,
+   "prices": {
+    "nhom-5": 1500000,
+    "1-2": 2400000,
+    "1-1": 3600000
+   }
+  },
+  {
+   "code": "2.4",
+   "slug": "lop-2-code-org-course-b",
+   "name": "Code.org Course B",
+   "grade": 2,
+   "level": 1,
+   "kind": "can-ban",
+   "kind_label": "Căn bản",
+   "track": "tu-duy",
+   "track_label": "Tư duy qua trò chơi",
+   "sessions": 8,
+   "sessions_note": "8",
+   "prerequisite": "Không",
+   "prerequisite_slugs": [],
+   "recommended": "",
+   "objective": "Chuỗi lệnh, vòng lặp, sự kiện và sửa lỗi ở mức lớp 1–2 của Code.org.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Vẽ hình bằng mã"
+    },
+    {
+     "no": 2,
+     "name": "Trò chơi của em"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Chuỗi lệnh dài hơn, đếm bước",
+     "practice": "Màn chơi mê cung",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Sửa lỗi bằng cách chạy từng bước",
+     "practice": "Màn chơi có lỗi sẵn",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "Vòng lặp",
+     "practice": "Màn chơi thu thập nhiều vật",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "🛠️ Project ①: Vẽ hình bằng mã",
+     "practice": "Vẽ hình vuông, cầu thang bằng lặp",
+     "is_project": true
+    },
+    {
+     "no": "5",
+     "content": "Sự kiện: khi nhấn, khi chạm",
+     "practice": "Trò chơi bấm vào con vật",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "Kết hợp lặp và sự kiện",
+     "practice": "Nhân vật nhảy khi bấm, lặp nhiều lần",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "🛠️ Project ②: Trò chơi của em – thiết kế",
+     "practice": "Vẽ ý tưởng trò chơi trên giấy",
+     "is_project": true
+    },
+    {
+     "no": "8",
+     "content": "🛠️ Project ② (tiếp)",
+     "practice": "Làm trên Code.org Play Lab, chơi chéo",
+     "is_project": true
+    }
+   ],
+   "price": 1200000,
+   "prices": {
+    "nhom-5": 1200000,
+    "1-2": 1920000,
+    "1-1": 2880000
+   }
+  },
+  {
+   "code": "3.1",
+   "slug": "lop-3-scratch-hoat-hinh-truyen",
+   "name": "Scratch: Hoạt hình & Truyện",
+   "grade": 3,
+   "level": 1,
+   "kind": "can-ban",
+   "kind_label": "Căn bản",
+   "track": "tu-duy",
+   "track_label": "Tư duy qua trò chơi",
+   "sessions": 12,
+   "sessions_note": "12",
+   "prerequisite": "Không",
+   "prerequisite_slugs": [],
+   "recommended": "",
+   "objective": "Sự kiện, chuỗi lệnh, hoạt ảnh, hội thoại bằng phát tin, chuyển cảnh, âm thanh.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Thiệp sinh nhật động"
+    },
+    {
+     "no": 2,
+     "name": "Truyện ngụ ngôn"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Sân khấu, sprite, phông nền, cờ xanh",
+     "practice": "Dựng cảnh khu rừng có 2 con vật",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Di chuyển và lướt đến vị trí",
+     "practice": "Chim bay từ cây này sang cây kia",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "Nói, nghĩ và đợi",
+     "practice": "Con vật tự giới thiệu",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "🛠️ Project ①: Thiệp sinh nhật động",
+     "practice": "Bánh kem hiện ra, nhân vật chúc mừng",
+     "is_project": true
+    },
+    {
+     "no": "5",
+     "content": "Trang phục và lặp: hoạt ảnh bước đi",
+     "practice": "Nhân vật đi bộ mượt",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "Hiệu ứng: màu, phóng to, mờ dần",
+     "practice": "Mặt trời mọc, bóng ma mờ dần",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "Phát tin nhắn để nói chuyện theo lượt",
+     "practice": "Hai nhân vật hỏi – đáp",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "Đổi phông nền và \"khi phông nền chuyển sang\"",
+     "practice": "Truyện có 2 cảnh",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "Âm thanh: nhạc nền, thu âm lời thoại",
+     "practice": "Lồng tiếng cho nhân vật",
+     "is_project": false
+    },
+    {
+     "no": "10",
+     "content": "🛠️ Project ②: Truyện ngụ ngôn – kịch bản",
+     "practice": "Vẽ storyboard 4 khung trên giấy",
+     "is_project": true
+    },
+    {
+     "no": "11",
+     "content": "🛠️ Project ② (tiếp) – lập trình",
+     "practice": "Dựng cảnh, hội thoại, nhạc nền",
+     "is_project": true
+    },
+    {
+     "no": "12",
+     "content": "🛠️ Project ② (tiếp) – công chiếu",
+     "practice": "Hoàn thiện, chiếu cho cả lớp và phụ huynh",
+     "is_project": true
+    }
+   ],
+   "price": 1800000,
+   "prices": {
+    "nhom-5": 1800000,
+    "1-2": 2880000,
+    "1-1": 4320000
+   }
+  },
+  {
+   "code": "3.2",
+   "slug": "lop-3-scratch-game-1",
+   "name": "Scratch Game 1",
+   "grade": 3,
+   "level": 1,
+   "kind": "can-ban",
+   "kind_label": "Căn bản",
+   "track": "game",
+   "track_label": "Làm game",
+   "sessions": 12,
+   "sessions_note": "12",
+   "prerequisite": "Làm quen Scratch hoặc Scratch: Hoạt hình & Truyện",
+   "prerequisite_slugs": [
+    "lop-3-scratch-hoat-hinh-truyen",
+    "lop-2-lam-quen-scratch"
+   ],
+   "recommended": "",
+   "objective": "Điều khiển bằng phím, tọa độ, điều kiện, biến điểm, kết thúc game.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Hứng trái cây"
+    },
+    {
+     "no": 2,
+     "name": "Mê cung 3 màn"
+    },
+    {
+     "no": 3,
+     "name": "Mèo đuổi chuột"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Điều khiển nhân vật bằng phím mũi tên",
+     "practice": "Nhân vật đi 4 hướng",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Tọa độ x, y trên sân khấu",
+     "practice": "Đặt nhân vật vào đúng góc",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "Cảm biến \"chạm vào\" và nếu… thì",
+     "practice": "Chạm cá thì mèo nói \"Bắt được\"",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "Biến: tạo biến Điểm, cộng và đặt lại",
+     "practice": "Mỗi lần chạm cộng 1 điểm",
+     "is_project": false
+    },
+    {
+     "no": "5",
+     "content": "Số ngẫu nhiên",
+     "practice": "Trái cây rơi ở vị trí bất kỳ",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "🛠️ Project ①: Hứng trái cây",
+     "practice": "Hứng trái được điểm, trái rơi liên tục",
+     "is_project": true
+    },
+    {
+     "no": "7",
+     "content": "Chạm màu: không đi xuyên tường",
+     "practice": "Lùi lại khi chạm tường đen",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "Nhiều màn chơi bằng phông nền",
+     "practice": "Về đích thì sang màn 2",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "🛠️ Project ②: Mê cung 3 màn",
+     "practice": "Mê cung khó dần, có đích ở mỗi màn",
+     "is_project": true
+    },
+    {
+     "no": "10",
+     "content": "Đồng hồ đếm ngược",
+     "practice": "Hết 30 giây thì dừng game",
+     "is_project": false
+    },
+    {
+     "no": "11",
+     "content": "Màn hình thắng, thua; dừng tất cả",
+     "practice": "Hiện \"Thắng\" hoặc \"Thua\"",
+     "is_project": false
+    },
+    {
+     "no": "12",
+     "content": "🛠️ Project ③: Mèo đuổi chuột",
+     "practice": "Game 2 người, có đếm giờ và màn hình kết thúc, chơi chéo",
+     "is_project": true
+    }
+   ],
+   "price": 1800000,
+   "prices": {
+    "nhom-5": 1800000,
+    "1-2": 2880000,
+    "1-1": 4320000
+   }
+  },
+  {
+   "code": "3.3",
+   "slug": "lop-3-robotics-lego-spike",
+   "name": "Robotics LEGO Spike",
+   "grade": 3,
+   "level": 1,
+   "kind": "van-dung",
+   "kind_label": "Vận dụng",
+   "track": "robotics",
+   "track_label": "Robot",
+   "sessions": 12,
+   "sessions_note": "12",
+   "prerequisite": "Không",
+   "prerequisite_slugs": [],
+   "recommended": "",
+   "objective": "Dùng bộ LEGO SPIKE Essential: động cơ theo góc và số vòng, cảm biến màu, ma trận đèn, nếu – thì – nếu không.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Robot vẫy tay chào"
+    },
+    {
+     "no": 2,
+     "name": "Máy phân loại màu"
+    },
+    {
+     "no": 3,
+     "name": "Xe giao hàng"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Hub, động cơ, ứng dụng SPIKE",
+     "practice": "Cho động cơ quay một vòng",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Quay theo góc: 90°, 180°, 360°",
+     "practice": "Kim đồng hồ chỉ đúng giờ",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "Tốc độ và chiều quay",
+     "practice": "Băng chuyền chạy nhanh, chậm, ngược",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "🛠️ Project ①: Robot vẫy tay chào",
+     "practice": "Lắp tay robot, lập trình vẫy 3 lần",
+     "is_project": true
+    },
+    {
+     "no": "5",
+     "content": "Ma trận đèn: hiện hình và chữ",
+     "practice": "Hiện mặt cười, mũi tên",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "Cảm biến màu: đọc màu",
+     "practice": "Robot nói tên màu nhìn thấy",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "Nếu – thì – nếu không theo màu",
+     "practice": "Đỏ thì dừng, xanh thì chạy",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "🛠️ Project ②: Máy phân loại màu",
+     "practice": "Tay gạt đẩy khối theo màu",
+     "is_project": true
+    },
+    {
+     "no": "9",
+     "content": "Xe hai động cơ: đi thẳng, rẽ",
+     "practice": "Xe đi hình chữ L",
+     "is_project": false
+    },
+    {
+     "no": "10",
+     "content": "Lặp mãi và kiểm tra màu dưới sàn",
+     "practice": "Xe dừng khi gặp vạch đỏ",
+     "is_project": false
+    },
+    {
+     "no": "11",
+     "content": "🛠️ Project ③: Xe giao hàng – lắp ráp",
+     "practice": "Lắp xe có cảm biến màu nhìn xuống sàn",
+     "is_project": true
+    },
+    {
+     "no": "12",
+     "content": "🛠️ Project ③ (tiếp) – thi đấu",
+     "practice": "Xe giao hàng theo vạch màu, thi tính giờ",
+     "is_project": true
+    }
+   ],
+   "price": 1800000,
+   "prices": {
+    "nhom-5": 1800000,
+    "1-2": 2880000,
+    "1-1": 4320000
+   }
+  },
+  {
+   "code": "3.4",
+   "slug": "lop-3-minecraft-education-code",
+   "name": "Minecraft Education: Code",
+   "grade": 3,
+   "level": 1,
+   "kind": "van-dung",
+   "kind_label": "Vận dụng",
+   "track": "tu-duy",
+   "track_label": "Tư duy qua trò chơi",
+   "sessions": 10,
+   "sessions_note": "10",
+   "prerequisite": "Không",
+   "prerequisite_slugs": [],
+   "recommended": "",
+   "objective": "Ra lệnh cho Agent, vòng lặp, tham số, điều kiện, lặp lồng nhau trong thế giới Minecraft.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Ngôi nhà đầu tiên"
+    },
+    {
+     "no": 2,
+     "name": "Nông trại tự động"
+    },
+    {
+     "no": 3,
+     "name": "Lâu đài"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Minecraft Education, di chuyển, Code Builder",
+     "practice": "Gọi Agent đến cạnh mình",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Lệnh Agent: đi, quay, đặt khối",
+     "practice": "Agent xây một hàng rào ngắn",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "Vòng lặp",
+     "practice": "Agent xây tường dài 20 khối",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "🛠️ Project ①: Ngôi nhà đầu tiên",
+     "practice": "Agent xây 4 bức tường",
+     "is_project": true
+    },
+    {
+     "no": "5",
+     "content": "Lệnh chat có tham số số",
+     "practice": "Gõ \"tuong 10\" thì xây tường dài 10",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "Agent kiểm tra khối phía trước: nếu… thì",
+     "practice": "Agent dừng khi gặp nước",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "🛠️ Project ②: Nông trại tự động",
+     "practice": "Agent cày, gieo hạt cả luống",
+     "is_project": true
+    },
+    {
+     "no": "8",
+     "content": "Vòng lặp lồng nhau",
+     "practice": "Xây sàn nhà 5×5",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "🛠️ Project ③: Lâu đài – xây",
+     "practice": "Tường, tháp bằng lặp lồng nhau",
+     "is_project": true
+    },
+    {
+     "no": "10",
+     "content": "🛠️ Project ③ (tiếp) – tham quan",
+     "practice": "Hoàn thiện, đi thăm lâu đài của nhau",
+     "is_project": true
+    }
+   ],
+   "price": 1500000,
+   "prices": {
+    "nhom-5": 1500000,
+    "1-2": 2400000,
+    "1-1": 3600000
+   }
+  },
+  {
+   "code": "4.1",
+   "slug": "lop-4-scratch-game-2",
+   "name": "Scratch Game 2",
+   "grade": 4,
+   "level": 1,
+   "kind": "nang-cao",
+   "kind_label": "Nâng cao",
+   "track": "game",
+   "track_label": "Làm game",
+   "sessions": 14,
+   "sessions_note": "14",
+   "prerequisite": "Scratch Game 1",
+   "prerequisite_slugs": [
+    "lop-3-scratch-game-1"
+   ],
+   "recommended": "",
+   "objective": "Trọng lực, nhân bản (clone), nhiều biến, nhiều màn chơi.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Chim vỗ cánh"
+    },
+    {
+     "no": 2,
+     "name": "Bắn thiên thạch"
+    },
+    {
+     "no": 3,
+     "name": "Game vượt ải"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Trọng lực: thay đổi y theo thời gian",
+     "practice": "Quả bóng rơi xuống đất",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Biến vận tốc: rơi nhanh dần, bật lên",
+     "practice": "Nhân vật nhảy lên rồi rơi xuống",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "🛠️ Project ①: Chim vỗ cánh – nhân vật",
+     "practice": "Chim rơi, nhấn phím để bay lên",
+     "is_project": true
+    },
+    {
+     "no": "4",
+     "content": "Nhân bản (clone): tạo bản sao",
+     "practice": "Mưa rơi bằng nhiều bản sao",
+     "is_project": false
+    },
+    {
+     "no": "5",
+     "content": "Xóa bản sao khi ra khỏi màn hình",
+     "practice": "Bản sao tự biến mất ở mép dưới",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "🛠️ Project ① (tiếp) – chướng ngại",
+     "practice": "Ống bay tới bằng clone, qua ống được 1 điểm",
+     "is_project": true
+    },
+    {
+     "no": "7",
+     "content": "Clone làm đạn",
+     "practice": "Máy bay bắn đạn khi bấm phím cách",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "Biến Mạng sống",
+     "practice": "Trúng địch mất 1 mạng, hết mạng thì thua",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "🛠️ Project ②: Bắn thiên thạch",
+     "practice": "Thiên thạch rơi ngẫu nhiên, có điểm và mạng",
+     "is_project": true
+    },
+    {
+     "no": "10",
+     "content": "Game nền tảng: đứng trên mặt đất",
+     "practice": "Nhân vật đi trên đất, không rơi xuyên",
+     "is_project": false
+    },
+    {
+     "no": "11",
+     "content": "Chạm tường và trần",
+     "practice": "Không đi xuyên tường khi nhảy",
+     "is_project": false
+    },
+    {
+     "no": "12",
+     "content": "Biến Màn chơi",
+     "practice": "Qua cửa thì sang màn tiếp theo",
+     "is_project": false
+    },
+    {
+     "no": "13",
+     "content": "🛠️ Project ③: Game vượt ải – thiết kế màn",
+     "practice": "Vẽ 3 màn khó dần",
+     "is_project": true
+    },
+    {
+     "no": "14",
+     "content": "🛠️ Project ③ (tiếp) – hoàn thiện",
+     "practice": "Thêm vật phẩm, chơi chéo, sửa lỗi, trình diễn",
+     "is_project": true
+    }
+   ],
+   "price": 2100000,
+   "prices": {
+    "nhom-5": 2100000,
+    "1-2": 3360000,
+    "1-1": 5040000
+   }
+  },
+  {
+   "code": "4.2",
+   "slug": "lop-4-am-nhac-nghe-thuat-bang-code",
+   "name": "Âm nhạc & Nghệ thuật bằng code",
+   "grade": 4,
+   "level": 1,
+   "kind": "van-dung",
+   "kind_label": "Vận dụng",
+   "track": "tu-duy",
+   "track_label": "Tư duy qua trò chơi",
+   "sessions": 10,
+   "sessions_note": "10",
+   "prerequisite": "Làm quen Scratch",
+   "prerequisite_slugs": [
+    "lop-2-lam-quen-scratch"
+   ],
+   "recommended": "",
+   "objective": "Tiện ích âm nhạc, bút vẽ, góc xoay, lặp lồng nhau, đồng bộ hình và nhạc.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Đàn piano ảo"
+    },
+    {
+     "no": 2,
+     "name": "Hoa văn kỳ diệu"
+    },
+    {
+     "no": 3,
+     "name": "Video ca nhạc"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Tiện ích Âm nhạc: nốt, phách, nhạc cụ",
+     "practice": "Chơi một bài thiếu nhi quen thuộc",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Phím bấm phát nốt",
+     "practice": "Mỗi phím một nốt nhạc",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "🛠️ Project ①: Đàn piano ảo",
+     "practice": "Vẽ phím đàn, bấm phím phát nốt",
+     "is_project": true
+    },
+    {
+     "no": "4",
+     "content": "Bút vẽ: đặt bút, nhấc bút, màu, độ dày",
+     "practice": "Vẽ cầu vồng nhiều màu",
+     "is_project": false
+    },
+    {
+     "no": "5",
+     "content": "Góc xoay và đa giác đều",
+     "practice": "Vẽ tam giác, hình vuông, lục giác",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "Lặp lồng nhau",
+     "practice": "Xoay hình vuông 12 lần thành bông hoa",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "🛠️ Project ②: Hoa văn kỳ diệu",
+     "practice": "Hoa văn nhiều lớp, đổi màu theo lặp",
+     "is_project": true
+    },
+    {
+     "no": "8",
+     "content": "Nhịp độ và giai điệu tự sáng tác",
+     "practice": "Viết giai điệu 8 ô nhịp",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "🛠️ Project ③: Video ca nhạc – dựng",
+     "practice": "Nhân vật nhảy theo nhịp bằng phát tin",
+     "is_project": true
+    },
+    {
+     "no": "10",
+     "content": "🛠️ Project ③ (tiếp) – công chiếu",
+     "practice": "Hoàn thiện, chiếu cho cả lớp",
+     "is_project": true
+    }
+   ],
+   "price": 1500000,
+   "prices": {
+    "nhom-5": 1500000,
+    "1-2": 2400000,
+    "1-1": 3600000
+   }
+  },
+  {
+   "code": "4.3",
+   "slug": "lop-4-micro-bit",
+   "name": "micro:bit",
+   "grade": 4,
+   "level": 1,
+   "kind": "van-dung",
+   "kind_label": "Vận dụng",
+   "track": "robotics",
+   "track_label": "Robot",
+   "sessions": 12,
+   "sessions_note": "12",
+   "prerequisite": "Không",
+   "prerequisite_slugs": [],
+   "recommended": "",
+   "objective": "Lập trình bo mạch micro:bit bằng MakeCode: nút bấm, biến, số ngẫu nhiên, cảm biến, radio.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Bảng tên LED"
+    },
+    {
+     "no": 2,
+     "name": "Xúc xắc điện tử"
+    },
+    {
+     "no": 3,
+     "name": "Oẳn tù tì hai máy"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "micro:bit và MakeCode: hiện chữ, hình",
+     "practice": "Hiện tên mình chạy trên đèn",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Sự kiện nút A, nút B",
+     "practice": "Nút A mặt cười, nút B mặt buồn",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "🛠️ Project ①: Bảng tên LED",
+     "practice": "Bấm nút đổi tên, sở thích, hình",
+     "is_project": true
+    },
+    {
+     "no": "4",
+     "content": "Biến: đếm số lần",
+     "practice": "Máy đếm bước bằng nút",
+     "is_project": false
+    },
+    {
+     "no": "5",
+     "content": "Cảm biến gia tốc: lắc",
+     "practice": "Lắc thì hiện hình ngẫu nhiên",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "🛠️ Project ②: Xúc xắc điện tử",
+     "practice": "Lắc ra số 1–6",
+     "is_project": true
+    },
+    {
+     "no": "7",
+     "content": "Nếu – thì – nếu không",
+     "practice": "Nghiêng trái hiện mũi tên trái",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "Cảm biến nhiệt độ và ánh sáng",
+     "practice": "Đo nhiệt độ lớp học",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "Radio: gửi và nhận số",
+     "practice": "Gửi mặt cười sang máy bạn",
+     "is_project": false
+    },
+    {
+     "no": "10",
+     "content": "🛠️ Project ③: Oẳn tù tì hai máy – luật chơi",
+     "practice": "Lắc chọn kéo, búa, bao",
+     "is_project": true
+    },
+    {
+     "no": "11",
+     "content": "🛠️ Project ③ (tiếp) – radio",
+     "practice": "Gửi lựa chọn, tính thắng thua",
+     "is_project": true
+    },
+    {
+     "no": "12",
+     "content": "🛠️ Project ③ (tiếp) – thi đấu",
+     "practice": "Giải oẳn tù tì cả lớp",
+     "is_project": true
+    }
+   ],
+   "price": 1800000,
+   "prices": {
+    "nhom-5": 1800000,
+    "1-2": 2880000,
+    "1-1": 4320000
+   }
+  },
+  {
+   "code": "4.4",
+   "slug": "lop-4-toan-hoc-qua-scratch",
+   "name": "Toán học qua Scratch",
+   "grade": 4,
+   "level": 1,
+   "kind": "van-dung",
+   "kind_label": "Vận dụng",
+   "track": "tu-duy",
+   "track_label": "Tư duy qua trò chơi",
+   "sessions": 10,
+   "sessions_note": "10",
+   "prerequisite": "Làm quen Scratch",
+   "prerequisite_slugs": [
+    "lop-2-lam-quen-scratch"
+   ],
+   "recommended": "",
+   "objective": "Dùng Scratch để học tọa độ, góc, phép tính, phân số theo chương trình Toán lớp 4.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Vẽ đa giác đều"
+    },
+    {
+     "no": 2,
+     "name": "Đố vui phép tính"
+    },
+    {
+     "no": 3,
+     "name": "Máy vẽ phân số"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Tọa độ x, y",
+     "practice": "Đưa nhân vật đến đúng điểm",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Góc và hướng xoay",
+     "practice": "Vẽ góc vuông, góc nhọn, góc tù",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "🛠️ Project ①: Vẽ đa giác đều",
+     "practice": "Nhập số cạnh, chương trình vẽ đa giác",
+     "is_project": true
+    },
+    {
+     "no": "4",
+     "content": "Biến và bốn phép tính",
+     "practice": "Máy tính hai số",
+     "is_project": false
+    },
+    {
+     "no": "5",
+     "content": "Hỏi – đáp và so sánh đáp án",
+     "practice": "Đố một phép nhân",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "🛠️ Project ②: Đố vui phép tính",
+     "practice": "10 câu ngẫu nhiên, tính điểm",
+     "is_project": true
+    },
+    {
+     "no": "7",
+     "content": "Phân số: chia hình thành phần bằng nhau",
+     "practice": "Chia hình tròn thành 4 phần",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "Tô màu số phần",
+     "practice": "Tô 3/4 hình",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "🛠️ Project ③: Máy vẽ phân số – lập trình",
+     "practice": "Nhập tử số, mẫu số, vẽ hình tương ứng",
+     "is_project": true
+    },
+    {
+     "no": "10",
+     "content": "🛠️ Project ③ (tiếp) – trình bày",
+     "practice": "Giải thích phân số cho bạn bằng chương trình",
+     "is_project": true
+    }
+   ],
+   "price": 1500000,
+   "prices": {
+    "nhom-5": 1500000,
+    "1-2": 2400000,
+    "1-1": 3600000
+   }
+  },
+  {
+   "code": "5.1",
+   "slug": "lop-5-scratch-chuyen-sau-luyen-thi-tin-hoc-tre",
+   "name": "Scratch chuyên sâu / Luyện thi Tin học trẻ",
+   "grade": 5,
+   "level": 1,
+   "kind": "luyen-thi",
+   "kind_label": "Luyện thi",
+   "track": "luyen-thi",
+   "track_label": "Luyện thi",
+   "sessions": 16,
+   "sessions_note": "16",
+   "prerequisite": "Scratch Game 1",
+   "prerequisite_slugs": [
+    "lop-3-scratch-game-1"
+   ],
+   "recommended": "",
+   "objective": "Danh sách, khối tự tạo, tìm kiếm, sắp xếp, xâu ký tự; làm đề thi Tin học trẻ khối tiểu học.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Máy tính bỏ túi"
+    },
+    {
+     "no": 2,
+     "name": "Ô chữ đố vui"
+    },
+    {
+     "no": 3,
+     "name": "Giải đề Tin học trẻ"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Hỏi – đáp và phép chia lấy dư",
+     "practice": "Kiểm tra số chẵn, số lẻ",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Điều kiện kép: và, hoặc, không",
+     "practice": "Xếp loại học lực theo điểm",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "🛠️ Project ①: Máy tính bỏ túi",
+     "practice": "Nút số, bốn phép tính, nút xóa",
+     "is_project": true
+    },
+    {
+     "no": "4",
+     "content": "Danh sách: thêm, xóa, lấy phần tử",
+     "practice": "Danh sách tên bạn trong lớp",
+     "is_project": false
+    },
+    {
+     "no": "5",
+     "content": "Duyệt danh sách bằng vòng lặp",
+     "practice": "Tính tổng điểm cả lớp",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "Tìm lớn nhất, nhỏ nhất, đếm",
+     "practice": "Tìm điểm cao nhất lớp",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "🛠️ Project ②: Ô chữ đố vui",
+     "practice": "Danh sách câu hỏi và đáp án, chấm điểm",
+     "is_project": true
+    },
+    {
+     "no": "8",
+     "content": "Khối tự tạo có tham số",
+     "practice": "Khối \"vẽ hình n cạnh\"",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "Tìm kiếm tuần tự",
+     "practice": "Tìm tên một bạn trong danh sách",
+     "is_project": false
+    },
+    {
+     "no": "10",
+     "content": "Sắp xếp nổi bọt",
+     "practice": "Sắp xếp danh sách điểm tăng dần",
+     "is_project": false
+    },
+    {
+     "no": "11",
+     "content": "Xâu ký tự: độ dài, ký tự thứ i, nối",
+     "practice": "Đảo ngược một từ",
+     "is_project": false
+    },
+    {
+     "no": "12",
+     "content": "Bài toán số: số nguyên tố, ước chung",
+     "practice": "Kiểm tra số nguyên tố",
+     "is_project": false
+    },
+    {
+     "no": "13",
+     "content": "🛠️ Project ③: Giải đề Tin học trẻ – đề 1",
+     "practice": "Đề theo chủ đề đã học",
+     "is_project": true
+    },
+    {
+     "no": "14",
+     "content": "🛠️ Project ③ (tiếp) – đề 2",
+     "practice": "Đề tổng hợp",
+     "is_project": true
+    },
+    {
+     "no": "15",
+     "content": "Thi thử có tính giờ",
+     "practice": "Làm bài như phòng thi",
+     "is_project": false
+    },
+    {
+     "no": "16",
+     "content": "Chữa đề và cách phân bổ thời gian",
+     "practice": "Tổng kết, lập kế hoạch ôn",
+     "is_project": false
+    }
+   ],
+   "price": 2400000,
+   "prices": {
+    "nhom-5": 2400000,
+    "1-2": 3840000,
+    "1-1": 5760000
+   }
+  },
+  {
+   "code": "5.2",
+   "slug": "lop-5-truyen-tranh-phim-hoat-hinh",
+   "name": "Truyện tranh & Phim hoạt hình",
+   "grade": 5,
+   "level": 1,
+   "kind": "van-dung",
+   "kind_label": "Vận dụng",
+   "track": "tu-duy",
+   "track_label": "Tư duy qua trò chơi",
+   "sessions": 12,
+   "sessions_note": "12",
+   "prerequisite": "Scratch: Hoạt hình & Truyện",
+   "prerequisite_slugs": [
+    "lop-3-scratch-hoat-hinh-truyen"
+   ],
+   "recommended": "",
+   "objective": "Tự vẽ nhân vật, viết kịch bản, dựng phim hoạt hình có âm thanh bằng Scratch.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Nhân vật của em"
+    },
+    {
+     "no": 2,
+     "name": "Phim 1 phút"
+    },
+    {
+     "no": 3,
+     "name": "Phim 2–3 phút"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Vẽ vector trong Scratch",
+     "practice": "Vẽ đồ vật đơn giản",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Nhân vật nhiều trang phục",
+     "practice": "Vẽ 4 dáng: đứng, đi, chạy, nói",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "🛠️ Project ①: Nhân vật của em",
+     "practice": "Nhân vật tự vẽ đi, chạy, nhảy",
+     "is_project": true
+    },
+    {
+     "no": "4",
+     "content": "Kịch bản và storyboard",
+     "practice": "Viết storyboard 6 khung",
+     "is_project": false
+    },
+    {
+     "no": "5",
+     "content": "Canh thời gian bằng phát tin",
+     "practice": "Hai nhân vật diễn đúng lượt",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "🛠️ Project ②: Phim 1 phút",
+     "practice": "Phim ngắn hoàn chỉnh 2 cảnh",
+     "is_project": true
+    },
+    {
+     "no": "7",
+     "content": "Góc máy: phóng to, cuộn nền",
+     "practice": "Hiệu ứng máy quay chạy theo nhân vật",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "Âm thanh và lồng tiếng",
+     "practice": "Thu âm lời thoại, chọn nhạc nền",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "Tiêu đề, phụ đề, đoạn kết",
+     "practice": "Thêm phần mở đầu và kết thúc",
+     "is_project": false
+    },
+    {
+     "no": "10",
+     "content": "🛠️ Project ③: Phim 2–3 phút – dựng",
+     "practice": "Dựng phim theo storyboard",
+     "is_project": true
+    },
+    {
+     "no": "11",
+     "content": "🛠️ Project ③ (tiếp) – xuất video",
+     "practice": "Quay màn hình, xuất file phim",
+     "is_project": true
+    },
+    {
+     "no": "12",
+     "content": "🛠️ Project ③ (tiếp) – liên hoan phim",
+     "practice": "Công chiếu, bình chọn phim",
+     "is_project": true
+    }
+   ],
+   "price": 1800000,
+   "prices": {
+    "nhom-5": 1800000,
+    "1-2": 2880000,
+    "1-1": 4320000
+   }
+  },
+  {
+   "code": "5.3",
+   "slug": "lop-5-robotics-thi-dau-mbot",
+   "name": "Robotics thi đấu mBot",
+   "grade": 5,
+   "level": 1,
+   "kind": "van-dung",
+   "kind_label": "Vận dụng",
+   "track": "robotics",
+   "track_label": "Robot",
+   "sessions": 14,
+   "sessions_note": "14",
+   "prerequisite": "Không (ưu tiên đã học Scratch)",
+   "prerequisite_slugs": [],
+   "recommended": "",
+   "objective": "Lập trình xe mBot bằng mBlock: động cơ, cảm biến dò đường, cảm biến siêu âm, chiến thuật thi đấu.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Xe điều khiển"
+    },
+    {
+     "no": 2,
+     "name": "Robot dò đường"
+    },
+    {
+     "no": 3,
+     "name": "Vượt sa hình"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "mBot và mBlock: nạp chương trình",
+     "practice": "Đèn LED nhấp nháy",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Động cơ: tiến, lùi, rẽ, tốc độ",
+     "practice": "Xe đi hình vuông",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "Điều khiển bằng bàn phím",
+     "practice": "Lái xe qua cổng",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "🛠️ Project ①: Xe điều khiển",
+     "practice": "Lái qua đường đua có chướng ngại",
+     "is_project": true
+    },
+    {
+     "no": "5",
+     "content": "Cảm biến dò đường: đọc giá trị",
+     "practice": "Hiện giá trị cảm biến khi qua vạch",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "Nếu – thì nhiều nhánh",
+     "practice": "Xử lý 4 trường hợp của cảm biến",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "Thuật toán dò đường",
+     "practice": "Xe đi theo vạch đen",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "🛠️ Project ②: Robot dò đường",
+     "practice": "Chạy ổn định qua khúc cua",
+     "is_project": true
+    },
+    {
+     "no": "9",
+     "content": "Cảm biến siêu âm: đo khoảng cách",
+     "practice": "Dừng cách vật 10 cm",
+     "is_project": false
+    },
+    {
+     "no": "10",
+     "content": "Tránh vật cản",
+     "practice": "Gặp vật thì rẽ sang hướng khác",
+     "is_project": false
+    },
+    {
+     "no": "11",
+     "content": "Ghép dò đường và tránh vật",
+     "practice": "Dò đường, gặp vật thì dừng chờ",
+     "is_project": false
+    },
+    {
+     "no": "12",
+     "content": "🛠️ Project ③: Vượt sa hình – chạy thử",
+     "practice": "Chạy thử sa hình thi đấu",
+     "is_project": true
+    },
+    {
+     "no": "13",
+     "content": "🛠️ Project ③ (tiếp) – tinh chỉnh",
+     "practice": "Chỉnh tốc độ, ghi lại thời gian",
+     "is_project": true
+    },
+    {
+     "no": "14",
+     "content": "🛠️ Project ③ (tiếp) – thi đấu",
+     "practice": "Giải đấu nội bộ",
+     "is_project": true
+    }
+   ],
+   "price": 2100000,
+   "prices": {
+    "nhom-5": 2100000,
+    "1-2": 3360000,
+    "1-1": 5040000
+   }
+  },
+  {
+   "code": "5.4",
+   "slug": "lop-5-thiet-ke-game-3d-voi-cospaces",
+   "name": "Thiết kế game 3D với CoSpaces",
+   "grade": 5,
+   "level": 1,
+   "kind": "van-dung",
+   "kind_label": "Vận dụng",
+   "track": "game",
+   "track_label": "Làm game",
+   "sessions": 10,
+   "sessions_note": "10",
+   "prerequisite": "Làm quen Scratch",
+   "prerequisite_slugs": [
+    "lop-2-lam-quen-scratch"
+   ],
+   "recommended": "",
+   "objective": "Dựng không gian 3D, lập trình CoBlocks: sự kiện, di chuyển, biến, điều kiện thắng.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Căn phòng mơ ước"
+    },
+    {
+     "no": 2,
+     "name": "Bảo tàng ảo"
+    },
+    {
+     "no": 3,
+     "name": "Game tìm kho báu 3D"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "CoSpaces: thêm và di chuyển vật thể 3D",
+     "practice": "Đặt cây, nhà, nhân vật",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Camera và bố cục không gian",
+     "practice": "Bố trí căn phòng nhìn đẹp",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "🛠️ Project ①: Căn phòng mơ ước",
+     "practice": "Phòng 3D của em",
+     "is_project": true
+    },
+    {
+     "no": "4",
+     "content": "CoBlocks: khi bấm vào thì nói",
+     "practice": "Bấm đồ vật thì nó giới thiệu",
+     "is_project": false
+    },
+    {
+     "no": "5",
+     "content": "Di chuyển vật thể và chuyển cảnh",
+     "practice": "Bấm cửa thì sang phòng khác",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "🛠️ Project ②: Bảo tàng ảo",
+     "practice": "Mỗi hiện vật kể một câu chuyện lịch sử",
+     "is_project": true
+    },
+    {
+     "no": "7",
+     "content": "Biến: đếm đồ tìm được",
+     "practice": "Bộ đếm hiện trên màn hình",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "Hẹn giờ và điều kiện thắng",
+     "practice": "Tìm đủ 5 món trong 60 giây",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "🛠️ Project ③: Game tìm kho báu 3D – lập trình",
+     "practice": "Thiết kế bản đồ, giấu đồ, lập trình",
+     "is_project": true
+    },
+    {
+     "no": "10",
+     "content": "🛠️ Project ③ (tiếp) – trải nghiệm",
+     "practice": "Chơi bằng điện thoại hoặc kính thực tế ảo",
+     "is_project": true
+    }
+   ],
+   "price": 1500000,
+   "prices": {
+    "nhom-5": 1500000,
+    "1-2": 2400000,
+    "1-1": 3600000
+   }
+  },
+  {
+   "code": "6.1",
+   "slug": "lop-6-scratch-master",
+   "name": "Scratch Master",
+   "grade": 6,
+   "level": 2,
+   "kind": "nang-cao",
+   "kind_label": "Nâng cao",
+   "track": "tu-duy",
+   "track_label": "Tư duy qua trò chơi",
+   "sessions": 14,
+   "sessions_note": "14",
+   "prerequisite": "Scratch Game 1",
+   "prerequisite_slugs": [
+    "lop-3-scratch-game-1"
+   ],
+   "recommended": "",
+   "objective": "Tổ chức code gọn gàng, game nhiều hệ thống, làm sản phẩm dự thi.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Game vượt ải hoàn chỉnh"
+    },
+    {
+     "no": 2,
+     "name": "Game nhập vai nhỏ"
+    },
+    {
+     "no": 3,
+     "name": "Sản phẩm dự thi"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Code gọn gàng: đặt tên, tách script, chú thích",
+     "practice": "Dọn lại một dự án cũ",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Trọng lực và va chạm với mặt đất",
+     "practice": "Nhân vật rơi, đứng trên nền",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "Nhảy, va chạm tường, nhiều màn",
+     "practice": "Hai màn chơi",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "🛠️ Project ①: Game vượt ải hoàn chỉnh",
+     "practice": "3 màn, vật phẩm, kẻ địch",
+     "is_project": true
+    },
+    {
+     "no": "5",
+     "content": "Bản đồ nhiều khu vực",
+     "practice": "Ra mép màn hình thì sang khu mới",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "Nhân vật phụ và nhiệm vụ bằng biến trạng thái",
+     "practice": "Nhận và hoàn thành nhiệm vụ",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "Túi đồ bằng danh sách",
+     "practice": "Nhặt và dùng vật phẩm",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "Máu và sát thương",
+     "practice": "Đánh quái đơn giản",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "🛠️ Project ②: Game nhập vai nhỏ",
+     "practice": "Ghép bản đồ, nhiệm vụ, túi đồ, chiến đấu",
+     "is_project": true
+    },
+    {
+     "no": "10",
+     "content": "Lên ý tưởng dự thi: vấn đề, người dùng, bản vẽ",
+     "practice": "Bản thiết kế trên giấy",
+     "is_project": false
+    },
+    {
+     "no": "11",
+     "content": "🛠️ Project ③: Sản phẩm dự thi – phần lõi",
+     "practice": "Làm tính năng chính",
+     "is_project": true
+    },
+    {
+     "no": "12",
+     "content": "🛠️ Project ③ (tiếp) – hoàn thiện",
+     "practice": "Thêm tính năng phụ, âm thanh",
+     "is_project": true
+    },
+    {
+     "no": "13",
+     "content": "🛠️ Project ③ (tiếp) – kiểm thử",
+     "practice": "Bạn chơi thử, ghi lỗi, sửa",
+     "is_project": true
+    },
+    {
+     "no": "14",
+     "content": "Thuyết trình sản phẩm",
+     "practice": "Trình bày như khi đi thi",
+     "is_project": false
+    }
+   ],
+   "price": 2520000,
+   "prices": {
+    "nhom-5": 2520000,
+    "1-2": 4060000,
+    "1-1": 6020000
+   }
+  },
+  {
+   "code": "6.2",
+   "slug": "lop-6-lam-quen-python-voi-rua-turtle",
+   "name": "Làm quen Python với rùa (Turtle)",
+   "grade": 6,
+   "level": 2,
+   "kind": "can-ban",
+   "kind_label": "Căn bản",
+   "track": "lap-trinh",
+   "track_label": "Viết code",
+   "sessions": 10,
+   "sessions_note": "10",
+   "prerequisite": "Một khóa Scratch bất kỳ",
+   "prerequisite_slugs": [],
+   "recommended": "",
+   "objective": "Viết code dạng chữ đầu tiên: lệnh, lặp for, biến, hàm đơn giản, qua vẽ hình.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Ngôi nhà"
+    },
+    {
+     "no": 2,
+     "name": "Bức tranh phong cảnh"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Code chữ khác kéo thả thế nào; forward, left, right",
+     "practice": "Vẽ đường gấp khúc",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Lỗi cú pháp và cách đọc thông báo lỗi",
+     "practice": "Sửa 5 chương trình có lỗi sẵn",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "Màu, độ dày, nhấc bút, goto",
+     "practice": "Vẽ hai hình tách rời",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "🛠️ Project ①: Ngôi nhà",
+     "practice": "Thân nhà, mái, cửa, cửa sổ",
+     "is_project": true
+    },
+    {
+     "no": "5",
+     "content": "Vòng lặp for … in range()",
+     "practice": "Hình vuông bằng 2 dòng lặp",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "Lặp và xoay: đa giác, bông hoa",
+     "practice": "Bông hoa 12 cánh",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "Biến: kích thước thay đổi",
+     "practice": "Hình vuông to dần",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "Hàm def có tham số",
+     "practice": "Hàm ve_sao(kich_thuoc)",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "🛠️ Project ②: Bức tranh phong cảnh – vẽ",
+     "practice": "Dùng hàm và lặp vẽ nhà, cây, mặt trời",
+     "is_project": true
+    },
+    {
+     "no": "10",
+     "content": "🛠️ Project ② (tiếp) – triển lãm",
+     "practice": "Hoàn thiện, triển lãm tranh code",
+     "is_project": true
+    }
+   ],
+   "price": 1800000,
+   "prices": {
+    "nhom-5": 1800000,
+    "1-2": 2900000,
+    "1-1": 4300000
+   }
+  },
+  {
+   "code": "6.3",
+   "slug": "lop-6-python-co-ban-1",
+   "name": "Python Cơ bản 1",
+   "grade": 6,
+   "level": 2,
+   "kind": "can-ban",
+   "kind_label": "Căn bản",
+   "track": "lap-trinh",
+   "track_label": "Viết code",
+   "sessions": 12,
+   "sessions_note": "12",
+   "prerequisite": "Không (khuyến khích đã học Làm quen Python với rùa (Turtle))",
+   "prerequisite_slugs": [
+    "lop-6-lam-quen-python-voi-rua-turtle"
+   ],
+   "recommended": "",
+   "objective": "Biến, kiểu dữ liệu, nhập xuất, điều kiện, vòng lặp. 100% căn bản, không dùng thư viện ngoài (trừ random).",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Máy tính đơn giản"
+    },
+    {
+     "no": 2,
+     "name": "Game đoán số"
+    },
+    {
+     "no": 3,
+     "name": "Oẳn tù tì với máy"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Python và Thonny; print; lỗi cú pháp",
+     "practice": "In thiệp chúc mừng bằng ký tự",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Biến; số nguyên, số thực, chuỗi; phép toán",
+     "practice": "Tính diện tích, chu vi",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "input() và đổi kiểu int(), float()",
+     "practice": "Hỏi tên, tuổi rồi trả lời",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "🛠️ Project ①: Máy tính đơn giản",
+     "practice": "Nhập 2 số và phép tính, in kết quả",
+     "is_project": true
+    },
+    {
+     "no": "5",
+     "content": "So sánh; if / else",
+     "practice": "Kiểm tra chẵn lẻ, đậu rớt",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "if / elif / else; and, or, not",
+     "practice": "Xếp loại học lực",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "Vòng lặp while; random.randint",
+     "practice": "Đếm ngược, lấy số ngẫu nhiên",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "🛠️ Project ②: Game đoán số",
+     "practice": "Gợi ý lớn hơn, nhỏ hơn; đếm lượt",
+     "is_project": true
+    },
+    {
+     "no": "9",
+     "content": "for … in range() và break",
+     "practice": "In bảng cửu chương",
+     "is_project": false
+    },
+    {
+     "no": "10",
+     "content": "Chuỗi: so sánh, lower(), upper()",
+     "practice": "Chuẩn hóa câu trả lời của người chơi",
+     "is_project": false
+    },
+    {
+     "no": "11",
+     "content": "🛠️ Project ③: Oẳn tù tì với máy",
+     "practice": "Nhiều ván, tính điểm, chọn số ván",
+     "is_project": true
+    },
+    {
+     "no": "12",
+     "content": "Ôn tập và kiểm tra",
+     "practice": "Trình diễn 3 sản phẩm",
+     "is_project": false
+    }
+   ],
+   "price": 2160000,
+   "prices": {
+    "nhom-5": 2160000,
+    "1-2": 3480000,
+    "1-1": 5160000
+   }
+  },
+  {
+   "code": "6.4",
+   "slug": "lop-6-thiet-ke-game-roblox-theo-template",
+   "name": "Thiết kế game Roblox (theo template)",
+   "grade": 6,
+   "level": 2,
+   "kind": "van-dung",
+   "kind_label": "Vận dụng",
+   "track": "game",
+   "track_label": "Làm game",
+   "sessions": 12,
+   "sessions_note": "12",
+   "prerequisite": "Một khóa Scratch",
+   "prerequisite_slugs": [],
+   "recommended": "",
+   "objective": "Dựng bản đồ 3D trong Roblox Studio, sửa script mẫu: sự kiện chạm, biến, vòng lặp.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Đường vượt chướng ngại"
+    },
+    {
+     "no": 2,
+     "name": "Chướng ngại có bẫy"
+    },
+    {
+     "no": 3,
+     "name": "Truy tìm kho báu"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Roblox Studio: Part, di chuyển, xoay, co giãn",
+     "practice": "Dựng sân chơi",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Thuộc tính: neo cố định, màu, vật liệu",
+     "practice": "Bậc thang lơ lửng",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "🛠️ Project ①: Đường vượt chướng ngại",
+     "practice": "10 chặng khó dần",
+     "is_project": true
+    },
+    {
+     "no": "4",
+     "content": "Script đầu tiên: print, đổi màu Part",
+     "practice": "Khối đổi màu liên tục",
+     "is_project": false
+    },
+    {
+     "no": "5",
+     "content": "Sự kiện chạm (theo mẫu)",
+     "practice": "Khối dung nham",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "Điểm hồi sinh",
+     "practice": "Hồi sinh tại chặng đã qua",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "🛠️ Project ②: Chướng ngại có bẫy",
+     "practice": "Thêm bẫy và điểm hồi sinh",
+     "is_project": true
+    },
+    {
+     "no": "8",
+     "content": "Biến, wait và vòng lặp",
+     "practice": "Bệ đỡ chạy qua lại",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "Vật phẩm nhặt được",
+     "practice": "Đồng xu biến mất khi chạm",
+     "is_project": false
+    },
+    {
+     "no": "10",
+     "content": "🛠️ Project ③: Truy tìm kho báu – bản đồ",
+     "practice": "Thiết kế bản đồ, giấu kho báu",
+     "is_project": true
+    },
+    {
+     "no": "11",
+     "content": "🛠️ Project ③ (tiếp) – lập trình",
+     "practice": "Đếm kho báu, báo thắng",
+     "is_project": true
+    },
+    {
+     "no": "12",
+     "content": "🛠️ Project ③ (tiếp) – chơi thử",
+     "practice": "Chơi game của nhau trong lớp",
+     "is_project": true
+    }
+   ],
+   "price": 2160000,
+   "prices": {
+    "nhom-5": 2160000,
+    "1-2": 3480000,
+    "1-1": 5160000
+   }
+  },
+  {
+   "code": "6.5",
+   "slug": "lop-6-micro-bit-iot-nho",
+   "name": "micro:bit & IoT nhỏ",
+   "grade": 6,
+   "level": 2,
+   "kind": "van-dung",
+   "kind_label": "Vận dụng",
+   "track": "robotics",
+   "track_label": "Robot",
+   "sessions": 12,
+   "sessions_note": "12",
+   "prerequisite": "Không",
+   "prerequisite_slugs": [],
+   "recommended": "",
+   "objective": "Cảm biến, linh kiện cắm ngoài, gửi và ghi dữ liệu đo đạc.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Nhiệt kế cảnh báo"
+    },
+    {
+     "no": 2,
+     "name": "Chuông báo cửa"
+    },
+    {
+     "no": 3,
+     "name": "Trạm thời tiết mini"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "MakeCode: sự kiện và biến",
+     "practice": "Bộ đếm người ra vào",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Cảm biến nhiệt độ",
+     "practice": "Hiện nhiệt độ phòng",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "🛠️ Project ①: Nhiệt kế cảnh báo",
+     "practice": "Hiện biểu tượng nóng, lạnh",
+     "is_project": true
+    },
+    {
+     "no": "4",
+     "content": "Cảm biến ánh sáng",
+     "practice": "Đèn ngủ tự bật khi tối",
+     "is_project": false
+    },
+    {
+     "no": "5",
+     "content": "Chân cắm và loa",
+     "practice": "Phát một đoạn nhạc",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "🛠️ Project ②: Chuông báo cửa",
+     "practice": "Cửa mở thì báo động",
+     "is_project": true
+    },
+    {
+     "no": "7",
+     "content": "Radio: gửi dữ liệu",
+     "practice": "Gửi nhiệt độ sang máy khác",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "Ghi dữ liệu theo thời gian",
+     "practice": "Ghi nhiệt độ mỗi phút",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "Đọc biểu đồ dữ liệu",
+     "practice": "Vẽ và đọc biểu đồ nhiệt độ",
+     "is_project": false
+    },
+    {
+     "no": "10",
+     "content": "🛠️ Project ③: Trạm thời tiết mini – lắp đặt",
+     "practice": "Trạm đo và trạm hiển thị qua radio",
+     "is_project": true
+    },
+    {
+     "no": "11",
+     "content": "🛠️ Project ③ (tiếp) – đo thực tế",
+     "practice": "Đo ở sân trường trong một buổi",
+     "is_project": true
+    },
+    {
+     "no": "12",
+     "content": "🛠️ Project ③ (tiếp) – báo cáo",
+     "practice": "Trình bày số liệu đo được",
+     "is_project": true
+    }
+   ],
+   "price": 2160000,
+   "prices": {
+    "nhom-5": 2160000,
+    "1-2": 3480000,
+    "1-1": 5160000
+   }
+  },
+  {
+   "code": "7.1",
+   "slug": "lop-7-python-co-ban-2",
+   "name": "Python Cơ bản 2",
+   "grade": 7,
+   "level": 2,
+   "kind": "can-ban",
+   "kind_label": "Căn bản",
+   "track": "lap-trinh",
+   "track_label": "Viết code",
+   "sessions": 14,
+   "sessions_note": "14",
+   "prerequisite": "Python Cơ bản 1",
+   "prerequisite_slugs": [
+    "lop-6-python-co-ban-1"
+   ],
+   "recommended": "",
+   "objective": "Hàm, list, chuỗi, dictionary, xử lý nhập sai. 100% căn bản.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Quản lý danh sách lớp"
+    },
+    {
+     "no": 2,
+     "name": "Trắc nghiệm"
+    },
+    {
+     "no": 3,
+     "name": "Game phiêu lưu bằng chữ"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Ôn Python Cơ bản 1",
+     "practice": "Bài kiểm tra đầu khóa",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Hàm def, tham số, return",
+     "practice": "Hàm đổi đơn vị đo",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "List: tạo, truy cập, append, remove, len",
+     "practice": "Danh sách món ăn",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "Duyệt và tìm kiếm trong list",
+     "practice": "Tìm tên trong danh sách",
+     "is_project": false
+    },
+    {
+     "no": "5",
+     "content": "🛠️ Project ①: Quản lý danh sách lớp",
+     "practice": "Menu thêm, xóa, tìm, in",
+     "is_project": true
+    },
+    {
+     "no": "6",
+     "content": "Chuỗi: cắt, split, join, f-string",
+     "practice": "Tách họ và tên",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "Dictionary: khóa và giá trị",
+     "practice": "Từ điển Anh – Việt mini",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "🛠️ Project ②: Trắc nghiệm",
+     "practice": "List các câu hỏi, chấm điểm",
+     "is_project": true
+    },
+    {
+     "no": "9",
+     "content": "Vòng lặp lồng nhau",
+     "practice": "Bảng cửu chương đầy đủ",
+     "is_project": false
+    },
+    {
+     "no": "10",
+     "content": "try / except khi người dùng nhập sai",
+     "practice": "Nhập số an toàn",
+     "is_project": false
+    },
+    {
+     "no": "11",
+     "content": "Thiết kế bằng sơ đồ trạng thái",
+     "practice": "Vẽ sơ đồ các phòng và lựa chọn",
+     "is_project": false
+    },
+    {
+     "no": "12",
+     "content": "🛠️ Project ③: Game phiêu lưu bằng chữ – bản đồ",
+     "practice": "Các phòng lưu bằng dictionary",
+     "is_project": true
+    },
+    {
+     "no": "13",
+     "content": "🛠️ Project ③ (tiếp) – túi đồ, thắng thua",
+     "practice": "Nhặt đồ, điều kiện thắng",
+     "is_project": true
+    },
+    {
+     "no": "14",
+     "content": "🛠️ Project ③ (tiếp) – kiểm thử",
+     "practice": "Chơi chéo, sửa lỗi, trình diễn",
+     "is_project": true
+    }
+   ],
+   "price": 2520000,
+   "prices": {
+    "nhom-5": 2520000,
+    "1-2": 4060000,
+    "1-1": 6020000
+   }
+  },
+  {
+   "code": "7.2",
+   "slug": "lop-7-thiet-ke-web-html-css",
+   "name": "Thiết kế web HTML/CSS",
+   "grade": 7,
+   "level": 2,
+   "kind": "can-ban",
+   "kind_label": "Căn bản",
+   "track": "web-app",
+   "track_label": "Web và app",
+   "sessions": 12,
+   "sessions_note": "12",
+   "prerequisite": "Không",
+   "prerequisite_slugs": [],
+   "recommended": "",
+   "objective": "Cấu trúc HTML, CSS cơ bản, box model, flexbox, trang hiển thị tốt trên điện thoại. 100% căn bản, không dùng framework.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Trang giới thiệu bản thân"
+    },
+    {
+     "no": 2,
+     "name": "Trang công thức nấu ăn"
+    },
+    {
+     "no": 3,
+     "name": "Website lớp học"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Web hoạt động thế nào; thẻ HTML; VS Code",
+     "practice": "Trang \"Xin chào\"",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Ảnh, liên kết, danh sách",
+     "practice": "Trang sở thích",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "CSS: màu, font, cỡ chữ, selector",
+     "practice": "Trang trí trang sở thích",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "🛠️ Project ①: Trang giới thiệu bản thân",
+     "practice": "Ảnh, sở thích, liên kết",
+     "is_project": true
+    },
+    {
+     "no": "5",
+     "content": "Box model: margin, padding, border",
+     "practice": "Thẻ thông tin có viền",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "Bảng và class",
+     "practice": "Thời khóa biểu",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "🛠️ Project ②: Trang công thức nấu ăn",
+     "practice": "Nguyên liệu, các bước, bảng dinh dưỡng",
+     "is_project": true
+    },
+    {
+     "no": "8",
+     "content": "Flexbox",
+     "practice": "Thanh menu ngang, hàng thẻ",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "Nhiều trang và menu điều hướng",
+     "practice": "Website 3 trang",
+     "is_project": false
+    },
+    {
+     "no": "10",
+     "content": "Responsive: hiển thị trên điện thoại",
+     "practice": "Menu xuống dòng khi màn hình hẹp",
+     "is_project": false
+    },
+    {
+     "no": "11",
+     "content": "🛠️ Project ③: Website lớp học – xây dựng",
+     "practice": "Trang chủ, thành viên, hoạt động",
+     "is_project": true
+    },
+    {
+     "no": "12",
+     "content": "🛠️ Project ③ (tiếp) – đưa lên mạng",
+     "practice": "Giáo viên hỗ trợ đưa web lên Internet, trình bày",
+     "is_project": true
+    }
+   ],
+   "price": 2160000,
+   "prices": {
+    "nhom-5": 2160000,
+    "1-2": 3480000,
+    "1-1": 5160000
+   }
+  },
+  {
+   "code": "7.3",
+   "slug": "lop-7-app-di-dong-keo-tha-mit-app-inventor",
+   "name": "App di động kéo thả (MIT App Inventor)",
+   "grade": 7,
+   "level": 2,
+   "kind": "van-dung",
+   "kind_label": "Vận dụng",
+   "track": "web-app",
+   "track_label": "Web và app",
+   "sessions": 12,
+   "sessions_note": "12",
+   "prerequisite": "Một khóa Scratch",
+   "prerequisite_slugs": [],
+   "recommended": "",
+   "objective": "Giao diện app, sự kiện, biến, điều kiện, danh sách, lưu dữ liệu trên điện thoại.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Máy tính"
+    },
+    {
+     "no": 2,
+     "name": "App đố vui"
+    },
+    {
+     "no": 3,
+     "name": "App học từ vựng"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Designer và Blocks; chạy app trên điện thoại",
+     "practice": "App \"Xin chào\"",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Nút bấm và ô nhập chữ",
+     "practice": "App chào theo tên",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "Biến và phép toán",
+     "practice": "App cộng hai số",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "🛠️ Project ①: Máy tính",
+     "practice": "4 phép tính, báo lỗi khi chia cho 0",
+     "is_project": true
+    },
+    {
+     "no": "5",
+     "content": "Điều kiện và so sánh",
+     "practice": "Kiểm tra đáp án",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "Danh sách và nhiều màn hình",
+     "practice": "Màn hình chào và màn hình chính",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "🛠️ Project ②: App đố vui",
+     "practice": "10 câu, chấm điểm",
+     "is_project": true
+    },
+    {
+     "no": "8",
+     "content": "TinyDB: lưu dữ liệu",
+     "practice": "Lưu điểm cao nhất",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "ListView: hiện, thêm, xóa",
+     "practice": "Danh sách việc cần làm",
+     "is_project": false
+    },
+    {
+     "no": "10",
+     "content": "🛠️ Project ③: App học từ vựng – nhập và lưu",
+     "practice": "Thêm từ, nghĩa",
+     "is_project": true
+    },
+    {
+     "no": "11",
+     "content": "🛠️ Project ③ (tiếp) – ôn tập",
+     "practice": "Chế độ ôn ngẫu nhiên",
+     "is_project": true
+    },
+    {
+     "no": "12",
+     "content": "🛠️ Project ③ (tiếp) – cài đặt",
+     "practice": "Xuất file cài đặt, cài lên điện thoại",
+     "is_project": true
+    }
+   ],
+   "price": 2160000,
+   "prices": {
+    "nhom-5": 2160000,
+    "1-2": 3480000,
+    "1-1": 5160000
+   }
+  },
+  {
+   "code": "7.4",
+   "slug": "lop-7-roblox-nang-cao",
+   "name": "Roblox nâng cao",
+   "grade": 7,
+   "level": 2,
+   "kind": "nang-cao",
+   "kind_label": "Nâng cao",
+   "track": "game",
+   "track_label": "Làm game",
+   "sessions": 14,
+   "sessions_note": "14",
+   "prerequisite": "Thiết kế game Roblox (theo template)",
+   "prerequisite_slugs": [
+    "lop-6-thiet-ke-game-roblox-theo-template"
+   ],
+   "recommended": "",
+   "objective": "Tự viết script Lua: biến, điều kiện, hàm, vòng lặp, table, giao diện người chơi.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Cửa tự động và bẫy"
+    },
+    {
+     "no": 2,
+     "name": "Nhặt xu tính điểm"
+    },
+    {
+     "no": 3,
+     "name": "Game có cửa hàng"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Lua: biến, kiểu dữ liệu, print",
+     "practice": "In thông tin người chơi",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "if và so sánh",
+     "practice": "Cửa chỉ mở cho người đủ điểm",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "Hàm",
+     "practice": "Hàm mở và đóng cửa",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "🛠️ Project ①: Cửa tự động và bẫy",
+     "practice": "Cửa mở khi lại gần, bẫy tự viết",
+     "is_project": true
+    },
+    {
+     "no": "5",
+     "content": "Vòng lặp for và while",
+     "practice": "Dãy bệ đỡ sinh tự động",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "Bảng xếp hạng điểm",
+     "practice": "Hiện điểm người chơi",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "🛠️ Project ②: Nhặt xu tính điểm",
+     "practice": "Xu cộng điểm, xu tự xuất hiện lại",
+     "is_project": true
+    },
+    {
+     "no": "8",
+     "content": "Script phía máy chủ và phía người chơi",
+     "practice": "Phân biệt hai loại script",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "Giao diện: nút, nhãn",
+     "practice": "Nút mở bảng menu",
+     "is_project": false
+    },
+    {
+     "no": "10",
+     "content": "Gửi yêu cầu từ giao diện lên máy chủ",
+     "practice": "Bấm nút thì máy chủ cộng điểm",
+     "is_project": false
+    },
+    {
+     "no": "11",
+     "content": "🛠️ Project ③: Game có cửa hàng – giao diện",
+     "practice": "Giao diện cửa hàng",
+     "is_project": true
+    },
+    {
+     "no": "12",
+     "content": "🛠️ Project ③ (tiếp) – mua bán",
+     "practice": "Trừ điểm, trao vật phẩm",
+     "is_project": true
+    },
+    {
+     "no": "13",
+     "content": "🛠️ Project ③ (tiếp) – kiểm thử",
+     "practice": "Nhiều người chơi thử, sửa lỗi",
+     "is_project": true
+    },
+    {
+     "no": "14",
+     "content": "🛠️ Project ③ (tiếp) – xuất bản",
+     "practice": "Xuất bản trong nhóm lớp, trình diễn",
+     "is_project": true
+    }
+   ],
+   "price": 2520000,
+   "prices": {
+    "nhom-5": 2520000,
+    "1-2": 4060000,
+    "1-1": 6020000
+   }
+  },
+  {
+   "code": "7.5",
+   "slug": "lop-7-sang-tao-voi-ai-anh-video-nhac-am-thanh",
+   "name": "Sáng tạo với AI: ảnh, video, nhạc, âm thanh",
+   "grade": 7,
+   "level": 2,
+   "kind": "van-dung",
+   "kind_label": "Vận dụng",
+   "track": "ai",
+   "track_label": "AI",
+   "sessions": 10,
+   "sessions_note": "10",
+   "prerequisite": "Không",
+   "prerequisite_slugs": [],
+   "recommended": "",
+   "objective": "Dùng công cụ AI tạo ảnh, giọng đọc, nhạc, video đúng cách: viết mô tả rõ, chỉnh sửa, ghi nhãn nội dung AI, tôn trọng bản quyền và người thật. Không dùng chatbot.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Bộ thẻ nhân vật truyện"
+    },
+    {
+     "no": 2,
+     "name": "Video giới thiệu câu lạc bộ"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "AI tạo sinh là gì; AI học từ dữ liệu nên có thể sai và thiên lệch",
+     "practice": "So sánh ảnh do người chụp và ảnh do AI tạo",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Viết mô tả tạo ảnh: chủ thể, bối cảnh, phong cách, góc nhìn",
+     "practice": "Tạo ảnh linh vật cho lớp bằng Canva for Education",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "Sửa mô tả từng bước và chọn kết quả tốt",
+     "practice": "Tạo 5 phiên bản, giải thích vì sao chọn một",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "🛠️ Project ①: Bộ thẻ nhân vật truyện",
+     "practice": "4 thẻ nhân vật tạo bằng AI, chỉnh bố cục và chữ",
+     "is_project": true
+    },
+    {
+     "no": "5",
+     "content": "Bản quyền, ghi nguồn, gắn nhãn \"tạo bằng AI\"; không dùng mặt và giọng người thật",
+     "practice": "Gắn nhãn cho bộ thẻ, viết nội quy dùng AI của lớp",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "Giọng đọc từ văn bản: chọn giọng, tốc độ, ngắt câu",
+     "practice": "Lồng tiếng thuyết minh 30 giây",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "Nhạc và hiệu ứng âm thanh bằng AI: thể loại, nhịp, cảm xúc (giáo viên thao tác với bạn dưới 13 tuổi)",
+     "practice": "Tạo nhạc nền và tiếng động cho một cảnh",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "Video từ ảnh và mô tả; dựng ghép cảnh",
+     "practice": "Dựng đoạn video 15 giây",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "🛠️ Project ②: Video giới thiệu câu lạc bộ – kịch bản và tư liệu",
+     "practice": "Viết kịch bản 30 giây, tạo ảnh, giọng đọc, nhạc",
+     "is_project": true
+    },
+    {
+     "no": "10",
+     "content": "🛠️ Project ② (tiếp) – dựng và công chiếu; nhận biết video giả mạo",
+     "practice": "Dựng video có nhãn AI, chiếu cho lớp, chơi \"đâu là video giả\"",
+     "is_project": true
+    }
+   ],
+   "price": 1800000,
+   "prices": {
+    "nhom-5": 1800000,
+    "1-2": 2900000,
+    "1-1": 4300000
+   }
+  },
+  {
+   "code": "8.1",
+   "slug": "lop-8-python-thuat-toan-luyen-hsg",
+   "name": "Python & Thuật toán (luyện HSG)",
+   "grade": 8,
+   "level": 2,
+   "kind": "luyen-thi",
+   "kind_label": "Luyện thi",
+   "track": "luyen-thi",
+   "track_label": "Luyện thi",
+   "sessions": 16,
+   "sessions_note": "16",
+   "prerequisite": "Python Cơ bản 2",
+   "prerequisite_slugs": [
+    "lop-7-python-co-ban-2"
+   ],
+   "recommended": "",
+   "objective": "Tư duy thuật toán: số học, mảng, tìm kiếm, sắp xếp, xâu, đệ quy, tham lam ở mức thi học sinh giỏi THCS.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Bộ bài số học"
+    },
+    {
+     "no": 2,
+     "name": "Bộ bài tìm kiếm và sắp xếp"
+    },
+    {
+     "no": 3,
+     "name": "Thi thử"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Đọc đề, nhập xuất đúng định dạng",
+     "practice": "Bài nhập xuất",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Chia hết, ước, số nguyên tố",
+     "practice": "5 bài số học",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "Ước chung lớn nhất (Euclid), tách chữ số",
+     "practice": "5 bài",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "🛠️ Project ①: Bộ bài số học",
+     "practice": "10 bài, chấm tự động",
+     "is_project": true
+    },
+    {
+     "no": "5",
+     "content": "Mảng: tổng, lớn nhất, nhỏ nhất, đếm",
+     "practice": "5 bài mảng",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "Mảng 2 chiều",
+     "practice": "Bài ma trận, lưới ô",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "Tìm kiếm tuần tự và tìm kiếm nhị phân",
+     "practice": "Tìm vị trí phần tử",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "Sắp xếp chọn, nổi bọt; sort()",
+     "practice": "So sánh tốc độ các cách",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "🛠️ Project ②: Bộ bài tìm kiếm và sắp xếp",
+     "practice": "10 bài",
+     "is_project": true
+    },
+    {
+     "no": "10",
+     "content": "Xâu: đối xứng, đếm ký tự, chuẩn hóa",
+     "practice": "5 bài xâu",
+     "is_project": false
+    },
+    {
+     "no": "11",
+     "content": "Tổng tiền tố",
+     "practice": "Bài truy vấn tổng đoạn",
+     "is_project": false
+    },
+    {
+     "no": "12",
+     "content": "Đệ quy",
+     "practice": "Giai thừa, Fibonacci, tháp Hà Nội",
+     "is_project": false
+    },
+    {
+     "no": "13",
+     "content": "Tham lam",
+     "practice": "Đổi tiền, xếp lịch",
+     "is_project": false
+    },
+    {
+     "no": "14",
+     "content": "🛠️ Project ③: Thi thử – đề 1",
+     "practice": "Đề theo cấu trúc thi học sinh giỏi",
+     "is_project": true
+    },
+    {
+     "no": "15",
+     "content": "🛠️ Project ③ (tiếp) – đề 2",
+     "practice": "Đề nâng cao",
+     "is_project": true
+    },
+    {
+     "no": "16",
+     "content": "Chữa đề và chiến thuật thi",
+     "practice": "Tổng kết",
+     "is_project": false
+    }
+   ],
+   "price": 2880000,
+   "prices": {
+    "nhom-5": 2880000,
+    "1-2": 4640000,
+    "1-1": 6880000
+   }
+  },
+  {
+   "code": "8.2",
+   "slug": "lop-8-web-front-end-co-ban-javascript",
+   "name": "Web Front-end cơ bản (JavaScript)",
+   "grade": 8,
+   "level": 2,
+   "kind": "can-ban",
+   "kind_label": "Căn bản",
+   "track": "web-app",
+   "track_label": "Web và app",
+   "sessions": 14,
+   "sessions_note": "14",
+   "prerequisite": "Thiết kế web HTML/CSS",
+   "prerequisite_slugs": [
+    "lop-7-thiet-ke-web-html-css"
+   ],
+   "recommended": "",
+   "objective": "JavaScript căn bản, DOM, sự kiện, lưu trữ trên trình duyệt. 100% JavaScript thuần, không thư viện.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Máy tính trên web"
+    },
+    {
+     "no": 2,
+     "name": "Danh sách việc cần làm"
+    },
+    {
+     "no": 3,
+     "name": "Đố vui tính giờ"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "JavaScript và console; biến, kiểu dữ liệu",
+     "practice": "Tính toán trong console",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Toán tử, if / else",
+     "practice": "Kiểm tra tuổi",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "Hàm",
+     "practice": "Hàm đổi nhiệt độ",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "DOM: chọn phần tử, đổi chữ, sự kiện bấm",
+     "practice": "Nút đổi lời chào",
+     "is_project": false
+    },
+    {
+     "no": "5",
+     "content": "🛠️ Project ①: Máy tính trên web",
+     "practice": "Nút số, phép tính, nút xóa",
+     "is_project": true
+    },
+    {
+     "no": "6",
+     "content": "Mảng và vòng lặp",
+     "practice": "In danh sách ra trang",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "Tạo và xóa phần tử trên trang",
+     "practice": "Thêm dòng mới vào danh sách",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "🛠️ Project ②: Danh sách việc cần làm",
+     "practice": "Thêm, xóa, đánh dấu xong",
+     "is_project": true
+    },
+    {
+     "no": "9",
+     "content": "localStorage và JSON",
+     "practice": "Giữ danh sách khi tải lại trang",
+     "is_project": false
+    },
+    {
+     "no": "10",
+     "content": "Object và mảng object",
+     "practice": "Danh sách học sinh có điểm",
+     "is_project": false
+    },
+    {
+     "no": "11",
+     "content": "Hẹn giờ: setInterval",
+     "practice": "Đồng hồ đếm ngược",
+     "is_project": false
+    },
+    {
+     "no": "12",
+     "content": "🛠️ Project ③: Đố vui tính giờ – dữ liệu và giao diện",
+     "practice": "Câu hỏi lưu bằng mảng object",
+     "is_project": true
+    },
+    {
+     "no": "13",
+     "content": "🛠️ Project ③ (tiếp) – chấm điểm",
+     "practice": "Kết quả, lưu điểm cao",
+     "is_project": true
+    },
+    {
+     "no": "14",
+     "content": "Ôn tập và kiểm tra",
+     "practice": "Trình diễn 3 sản phẩm",
+     "is_project": false
+    }
+   ],
+   "price": 2520000,
+   "prices": {
+    "nhom-5": 2520000,
+    "1-2": 4060000,
+    "1-1": 6020000
+   }
+  },
+  {
+   "code": "8.3",
+   "slug": "lop-8-lam-game-voi-pygame",
+   "name": "Làm game với Pygame",
+   "grade": 8,
+   "level": 2,
+   "kind": "van-dung",
+   "kind_label": "Vận dụng",
+   "track": "game",
+   "track_label": "Làm game",
+   "sessions": 14,
+   "sessions_note": "14",
+   "prerequisite": "Python Cơ bản 2",
+   "prerequisite_slugs": [
+    "lop-7-python-co-ban-2"
+   ],
+   "recommended": "",
+   "objective": "Vòng lặp game, vẽ, chuyển động, va chạm, hình ảnh và âm thanh.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Bóng nảy"
+    },
+    {
+     "no": 2,
+     "name": "Rắn săn mồi"
+    },
+    {
+     "no": 3,
+     "name": "Chim vượt ống"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Pygame: cửa sổ, vòng lặp game, sự kiện thoát",
+     "practice": "Cửa sổ trống chạy ổn",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Vẽ hình, màu, tọa độ, khung hình mỗi giây",
+     "practice": "Vẽ ngôi nhà",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "Vận tốc và chuyển động",
+     "practice": "Bóng chạy ngang màn hình",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "🛠️ Project ①: Bóng nảy",
+     "practice": "20 quả bóng nảy trong khung",
+     "is_project": true
+    },
+    {
+     "no": "5",
+     "content": "Bàn phím và hình chữ nhật va chạm",
+     "practice": "Hộp di chuyển, chạm vật",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "Lưới ô và list",
+     "practice": "Rắn di chuyển trên lưới",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "🛠️ Project ②: Rắn săn mồi – ăn mồi",
+     "practice": "Mồi ngẫu nhiên, rắn dài ra",
+     "is_project": true
+    },
+    {
+     "no": "8",
+     "content": "🛠️ Project ② (tiếp) – thua và chơi lại",
+     "practice": "Điểm, game over, chơi lại",
+     "is_project": true
+    },
+    {
+     "no": "9",
+     "content": "Hình ảnh nhân vật và âm thanh",
+     "practice": "Nhân vật có hình và tiếng động",
+     "is_project": false
+    },
+    {
+     "no": "10",
+     "content": "Trọng lực và nhảy",
+     "practice": "Nhân vật nhảy qua hố",
+     "is_project": false
+    },
+    {
+     "no": "11",
+     "content": "🛠️ Project ③: Chim vượt ống – chim và ống",
+     "practice": "Ống chạy tới, va chạm",
+     "is_project": true
+    },
+    {
+     "no": "12",
+     "content": "🛠️ Project ③ (tiếp) – điểm và menu",
+     "practice": "Điểm, màn hình bắt đầu",
+     "is_project": true
+    },
+    {
+     "no": "13",
+     "content": "🛠️ Project ③ (tiếp) – kiểm thử",
+     "practice": "Sửa lỗi theo góp ý của bạn",
+     "is_project": true
+    },
+    {
+     "no": "14",
+     "content": "Giải đấu điểm cao",
+     "practice": "Trình diễn",
+     "is_project": false
+    }
+   ],
+   "price": 2520000,
+   "prices": {
+    "nhom-5": 2520000,
+    "1-2": 4060000,
+    "1-1": 6020000
+   }
+  },
+  {
+   "code": "8.4",
+   "slug": "lop-8-ai-nhan-dien-day-may-hoc",
+   "name": "AI nhận diện: dạy máy học",
+   "grade": 8,
+   "level": 2,
+   "kind": "van-dung",
+   "kind_label": "Vận dụng",
+   "track": "ai",
+   "track_label": "AI",
+   "sessions": 10,
+   "sessions_note": "10",
+   "prerequisite": "Không (khuyến khích đã học Sáng tạo với AI: ảnh, video, nhạc, âm thanh)",
+   "prerequisite_slugs": [
+    "lop-7-sang-tao-voi-ai-anh-video-nhac-am-thanh"
+   ],
+   "recommended": "",
+   "objective": "Thu thập dữ liệu, huấn luyện và đánh giá mô hình nhận diện ảnh, âm thanh, cử chỉ bằng Teachable Machine; hiểu dữ liệu lệch làm AI sai.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Phân loại rác"
+    },
+    {
+     "no": 2,
+     "name": "Điều khiển game bằng cử chỉ"
+    },
+    {
+     "no": 3,
+     "name": "Đèn bật bằng giọng nói"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Máy học khác lập trình thường thế nào",
+     "practice": "Thử 3 loại mô hình: ảnh, âm thanh, tư thế",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Dữ liệu tốt: đủ nhiều, đa dạng, cân bằng",
+     "practice": "Thu ảnh theo nhóm",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "🛠️ Project ①: Phân loại rác",
+     "practice": "Nhận diện rác hữu cơ, nhựa, giấy",
+     "is_project": true
+    },
+    {
+     "no": "4",
+     "content": "Đánh giá mô hình bằng dữ liệu mới",
+     "practice": "Bảng đếm đúng, sai",
+     "is_project": false
+    },
+    {
+     "no": "5",
+     "content": "Dữ liệu lệch làm AI thiên vị",
+     "practice": "Thí nghiệm: huấn luyện thiếu một loại",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "Mô hình cử chỉ trong Scratch",
+     "practice": "Nhân vật Scratch làm theo tay",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "🛠️ Project ②: Điều khiển game bằng cử chỉ",
+     "practice": "Game Scratch chơi bằng tay",
+     "is_project": true
+    },
+    {
+     "no": "8",
+     "content": "Nhận diện âm thanh",
+     "practice": "Phân biệt tiếng vỗ tay, huýt sáo",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "🛠️ Project ③: Đèn bật bằng giọng nói – huấn luyện",
+     "practice": "Mô hình âm thanh điều khiển nhân vật",
+     "is_project": true
+    },
+    {
+     "no": "10",
+     "content": "🛠️ Project ③ (tiếp) – quyền riêng tư",
+     "practice": "Trình diễn; thảo luận dữ liệu khuôn mặt, giọng nói",
+     "is_project": true
+    }
+   ],
+   "price": 1800000,
+   "prices": {
+    "nhom-5": 1800000,
+    "1-2": 2900000,
+    "1-1": 4300000
+   }
+  },
+  {
+   "code": "8.5",
+   "slug": "lop-8-robotics-arduino",
+   "name": "Robotics & Arduino",
+   "grade": 8,
+   "level": 2,
+   "kind": "van-dung",
+   "kind_label": "Vận dụng",
+   "track": "robotics",
+   "track_label": "Robot",
+   "sessions": 14,
+   "sessions_note": "14",
+   "prerequisite": "Không (khuyến khích đã học micro:bit)",
+   "prerequisite_slugs": [
+    "lop-4-micro-bit"
+   ],
+   "recommended": "",
+   "objective": "Mạch điện cơ bản, vào ra số và tương tự, cảm biến, động cơ, an toàn điện.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Đèn giao thông"
+    },
+    {
+     "no": 2,
+     "name": "Tưới cây tự động"
+    },
+    {
+     "no": 3,
+     "name": "Nhà thông minh mini"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Arduino, mạch điện, điện trở, bảng mạch thử",
+     "practice": "LED nhấp nháy",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "digitalWrite, delay, biến",
+     "practice": "Dãy đèn chạy",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "🛠️ Project ①: Đèn giao thông",
+     "practice": "3 đèn đúng chu kỳ",
+     "is_project": true
+    },
+    {
+     "no": "4",
+     "content": "Nút nhấn và if",
+     "practice": "Nút bật tắt đèn",
+     "is_project": false
+    },
+    {
+     "no": "5",
+     "content": "analogRead: biến trở, cảm biến độ ẩm đất",
+     "practice": "Đọc độ ẩm đất",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "Serial Monitor",
+     "practice": "In giá trị cảm biến ra máy tính",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "Relay, máy bơm mini, an toàn điện",
+     "practice": "Bật tắt bơm",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "🛠️ Project ②: Tưới cây tự động",
+     "practice": "Đất khô thì bơm",
+     "is_project": true
+    },
+    {
+     "no": "9",
+     "content": "Cảm biến nhiệt độ, độ ẩm và màn hình LCD",
+     "practice": "Hiện nhiệt độ, độ ẩm",
+     "is_project": false
+    },
+    {
+     "no": "10",
+     "content": "Servo và cảm biến chuyển động",
+     "practice": "Cửa tự mở khi có người",
+     "is_project": false
+    },
+    {
+     "no": "11",
+     "content": "Hàm và tổ chức code",
+     "practice": "Tách chương trình thành hàm",
+     "is_project": false
+    },
+    {
+     "no": "12",
+     "content": "🛠️ Project ③: Nhà thông minh mini – mô hình",
+     "practice": "Lắp mô hình nhà",
+     "is_project": true
+    },
+    {
+     "no": "13",
+     "content": "🛠️ Project ③ (tiếp) – tích hợp",
+     "practice": "Ghép đèn, cửa, cảm biến",
+     "is_project": true
+    },
+    {
+     "no": "14",
+     "content": "🛠️ Project ③ (tiếp) – triển lãm",
+     "practice": "Trình diễn mô hình",
+     "is_project": true
+    }
+   ],
+   "price": 2520000,
+   "prices": {
+    "nhom-5": 2520000,
+    "1-2": 4060000,
+    "1-1": 6020000
+   }
+  },
+  {
+   "code": "9.1",
+   "slug": "lop-9-c-thuat-toan-luyen-thi-hsg-chuyen-tin",
+   "name": "C++ Thuật toán / Luyện thi HSG, chuyên Tin",
+   "grade": 9,
+   "level": 2,
+   "kind": "luyen-thi",
+   "kind_label": "Luyện thi",
+   "track": "luyen-thi",
+   "track_label": "Luyện thi",
+   "sessions": 24,
+   "sessions_note": "24",
+   "prerequisite": "Python Cơ bản 2 hoặc Python & Thuật toán (luyện HSG)",
+   "prerequisite_slugs": [
+    "lop-8-python-thuat-toan-luyen-hsg",
+    "lop-7-python-co-ban-2"
+   ],
+   "recommended": "",
+   "objective": "C++ căn bản và thuật toán ở mức thi học sinh giỏi cấp tỉnh, thi vào chuyên Tin.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Thi mini bộ bài cơ bản"
+    },
+    {
+     "no": 2,
+     "name": "Bộ bài theo chủ đề"
+    },
+    {
+     "no": 3,
+     "name": "Thi thử"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Cấu trúc chương trình C++, cin, cout, kiểu dữ liệu, tràn số",
+     "practice": "Bài nhập xuất",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "if, switch, toán tử",
+     "practice": "5 bài rẽ nhánh",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "for, while",
+     "practice": "5 bài vòng lặp",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "Số học: ước, sàng nguyên tố",
+     "practice": "5 bài",
+     "is_project": false
+    },
+    {
+     "no": "5",
+     "content": "Mảng một chiều",
+     "practice": "5 bài",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "Hàm và truyền tham chiếu",
+     "practice": "Viết lại bài cũ bằng hàm",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "Xâu string",
+     "practice": "5 bài xâu",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "🛠️ Project ①: Thi mini bộ bài cơ bản",
+     "practice": "8 bài, chấm tự động",
+     "is_project": true
+    },
+    {
+     "no": "9",
+     "content": "Độ phức tạp thuật toán",
+     "practice": "Phân tích các bài đã làm",
+     "is_project": false
+    },
+    {
+     "no": "10",
+     "content": "sort và so sánh tùy chỉnh",
+     "practice": "Sắp xếp theo nhiều tiêu chí",
+     "is_project": false
+    },
+    {
+     "no": "11",
+     "content": "Tìm kiếm nhị phân",
+     "practice": "5 bài",
+     "is_project": false
+    },
+    {
+     "no": "12",
+     "content": "Tổng tiền tố, mảng hiệu",
+     "practice": "5 bài",
+     "is_project": false
+    },
+    {
+     "no": "13",
+     "content": "Hai con trỏ, cửa sổ trượt",
+     "practice": "5 bài",
+     "is_project": false
+    },
+    {
+     "no": "14",
+     "content": "STL: vector, pair, map, set",
+     "practice": "Viết lại bài cũ bằng STL",
+     "is_project": false
+    },
+    {
+     "no": "15",
+     "content": "Đệ quy và quay lui",
+     "practice": "Sinh hoán vị, tổ hợp",
+     "is_project": false
+    },
+    {
+     "no": "16",
+     "content": "Tham lam",
+     "practice": "5 bài",
+     "is_project": false
+    },
+    {
+     "no": "17",
+     "content": "Quy hoạch động: ý tưởng và bài cơ bản",
+     "practice": "Leo cầu thang, đếm cách",
+     "is_project": false
+    },
+    {
+     "no": "18",
+     "content": "Quy hoạch động: cái túi, dãy con tăng dài nhất",
+     "practice": "5 bài",
+     "is_project": false
+    },
+    {
+     "no": "19",
+     "content": "🛠️ Project ②: Bộ bài theo chủ đề",
+     "practice": "10 bài các chủ đề đã học",
+     "is_project": true
+    },
+    {
+     "no": "20",
+     "content": "Đồ thị và duyệt theo chiều sâu",
+     "practice": "Đếm vùng liên thông",
+     "is_project": false
+    },
+    {
+     "no": "21",
+     "content": "Duyệt theo chiều rộng trên lưới",
+     "practice": "Đường ngắn nhất trong mê cung",
+     "is_project": false
+    },
+    {
+     "no": "22",
+     "content": "🛠️ Project ③: Thi thử – đề học sinh giỏi tỉnh",
+     "practice": "Làm bài tính giờ",
+     "is_project": true
+    },
+    {
+     "no": "23",
+     "content": "🛠️ Project ③ (tiếp) – đề thi vào chuyên Tin",
+     "practice": "Làm bài tính giờ",
+     "is_project": true
+    },
+    {
+     "no": "24",
+     "content": "Chữa đề và chiến thuật thi",
+     "practice": "Tổng kết",
+     "is_project": false
+    }
+   ],
+   "price": 4320000,
+   "prices": {
+    "nhom-5": 4320000,
+    "1-2": 6960000,
+    "1-1": 10320000
+   }
+  },
+  {
+   "code": "9.2",
+   "slug": "lop-9-python-ung-dung",
+   "name": "Python Ứng dụng",
+   "grade": 9,
+   "level": 2,
+   "kind": "van-dung",
+   "kind_label": "Vận dụng",
+   "track": "lap-trinh",
+   "track_label": "Viết code",
+   "sessions": 12,
+   "sessions_note": "12",
+   "prerequisite": "Python Cơ bản 2",
+   "prerequisite_slugs": [
+    "lop-7-python-co-ban-2"
+   ],
+   "recommended": "",
+   "objective": "Dùng Python vào việc thật: xử lý file, bảng điểm, biểu đồ, gọi API.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Đổi tên file hàng loạt"
+    },
+    {
+     "no": 2,
+     "name": "Phân tích điểm lớp"
+    },
+    {
+     "no": 3,
+     "name": "Bot báo thời tiết"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Module và cài thư viện bằng pip",
+     "practice": "Dùng datetime, random",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Làm việc với thư mục và file",
+     "practice": "Liệt kê ảnh trong thư mục",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "🛠️ Project ①: Đổi tên file hàng loạt",
+     "practice": "Đổi tên ảnh theo ngày chụp",
+     "is_project": true
+    },
+    {
+     "no": "4",
+     "content": "Đọc và ghi CSV",
+     "practice": "Đọc danh sách học sinh",
+     "is_project": false
+    },
+    {
+     "no": "5",
+     "content": "pandas: đọc Excel, lọc, tính trung bình",
+     "practice": "Điểm trung bình môn",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "matplotlib: biểu đồ cột, đường",
+     "practice": "Vẽ biểu đồ điểm",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "🛠️ Project ②: Phân tích điểm lớp",
+     "practice": "Thống kê, xếp loại, biểu đồ",
+     "is_project": true
+    },
+    {
+     "no": "8",
+     "content": "HTTP, API và JSON; thư viện requests",
+     "practice": "Gọi một API đơn giản",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "API thời tiết không cần khóa",
+     "practice": "Lấy dự báo thời tiết",
+     "is_project": false
+    },
+    {
+     "no": "10",
+     "content": "Gửi tin nhắn qua bot Telegram (bot do giáo viên tạo)",
+     "practice": "Bot gửi lời chào",
+     "is_project": false
+    },
+    {
+     "no": "11",
+     "content": "🛠️ Project ③: Bot báo thời tiết – lập trình",
+     "practice": "Gửi dự báo theo yêu cầu",
+     "is_project": true
+    },
+    {
+     "no": "12",
+     "content": "🛠️ Project ③ (tiếp) – hoàn thiện",
+     "practice": "Xử lý lỗi mạng, trình diễn",
+     "is_project": true
+    }
+   ],
+   "price": 2160000,
+   "prices": {
+    "nhom-5": 2160000,
+    "1-2": 3480000,
+    "1-1": 5160000
+   }
+  },
+  {
+   "code": "9.3",
+   "slug": "lop-9-web-dong",
+   "name": "Web động",
+   "grade": 9,
+   "level": 2,
+   "kind": "nang-cao",
+   "kind_label": "Nâng cao",
+   "track": "web-app",
+   "track_label": "Web và app",
+   "sessions": 14,
+   "sessions_note": "14",
+   "prerequisite": "Web Front-end cơ bản (JavaScript)",
+   "prerequisite_slugs": [
+    "lop-8-web-front-end-co-ban-javascript"
+   ],
+   "recommended": "",
+   "objective": "Gọi API bằng fetch, xử lý bất đồng bộ, hiển thị dữ liệu, đưa web lên Internet.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Trang thời tiết"
+    },
+    {
+     "no": 2,
+     "name": "Từ điển tiếng Anh"
+    },
+    {
+     "no": 3,
+     "name": "Web tra cứu sách"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "HTTP, API, JSON",
+     "practice": "Xem dữ liệu API trên trình duyệt",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "fetch, Promise, async/await",
+     "practice": "Lấy dữ liệu, in ra console",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "Hiển thị dữ liệu API lên trang",
+     "practice": "Danh sách người dùng mẫu",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "🛠️ Project ①: Trang thời tiết",
+     "practice": "Nhập thành phố, hiện thời tiết",
+     "is_project": true
+    },
+    {
+     "no": "5",
+     "content": "Form tìm kiếm và xử lý lỗi",
+     "practice": "Báo khi không tìm thấy",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "🛠️ Project ②: Từ điển tiếng Anh",
+     "practice": "Tra từ, nghĩa, phát âm",
+     "is_project": true
+    },
+    {
+     "no": "7",
+     "content": "Trạng thái đang tải; map, filter",
+     "practice": "Bộ lọc kết quả",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "Hiển thị dạng thẻ và phân trang",
+     "practice": "Lưới thẻ kết quả",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "CSS Grid và responsive",
+     "practice": "Giao diện trên điện thoại",
+     "is_project": false
+    },
+    {
+     "no": "10",
+     "content": "🛠️ Project ③: Web tra cứu sách – tìm kiếm",
+     "practice": "Dùng Open Library API",
+     "is_project": true
+    },
+    {
+     "no": "11",
+     "content": "🛠️ Project ③ (tiếp) – trang chi tiết",
+     "practice": "Trang chi tiết sách",
+     "is_project": true
+    },
+    {
+     "no": "12",
+     "content": "🛠️ Project ③ (tiếp) – yêu thích",
+     "practice": "Lưu sách yêu thích trên trình duyệt",
+     "is_project": true
+    },
+    {
+     "no": "13",
+     "content": "Đưa web lên Internet",
+     "practice": "Web có địa chỉ riêng",
+     "is_project": false
+    },
+    {
+     "no": "14",
+     "content": "Trình diễn",
+     "practice": "Trình bày sản phẩm",
+     "is_project": false
+    }
+   ],
+   "price": 2520000,
+   "prices": {
+    "nhom-5": 2520000,
+    "1-2": 4060000,
+    "1-1": 6020000
+   }
+  },
+  {
+   "code": "9.4",
+   "slug": "lop-9-hoc-tap-voi-ai-co-trach-nhiem",
+   "name": "Học tập với AI có trách nhiệm",
+   "grade": 9,
+   "level": 2,
+   "kind": "van-dung",
+   "kind_label": "Vận dụng",
+   "track": "ai",
+   "track_label": "AI",
+   "sessions": 10,
+   "sessions_note": "10",
+   "prerequisite": "Không",
+   "prerequisite_slugs": [],
+   "recommended": "",
+   "objective": "Dùng chatbot để hiểu bài, ôn tập, tìm lỗi trong code tự viết; biết kiểm chứng và không để AI làm hộ. Chỉ dùng công cụ cho phép độ tuổi, có phụ huynh đồng ý.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Bộ câu lệnh ôn bài"
+    },
+    {
+     "no": 2,
+     "name": "Thử thách bắt lỗi AI"
+    },
+    {
+     "no": 3,
+     "name": "Trợ lý học một môn"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Chatbot hoạt động thế nào: đoán chữ tiếp theo",
+     "practice": "Hỏi thử và ghi lại chỗ AI trả lời sai",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Quy định độ tuổi và thông tin cá nhân",
+     "practice": "Lập danh sách thông tin không bao giờ đưa cho AI",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "Câu lệnh tốt: vai trò, bối cảnh, yêu cầu, định dạng",
+     "practice": "Viết lại câu lệnh kém thành câu lệnh tốt",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "🛠️ Project ①: Bộ câu lệnh ôn bài",
+     "practice": "Câu lệnh tạo câu hỏi ôn, giải thích lại bài",
+     "is_project": true
+    },
+    {
+     "no": "5",
+     "content": "AI bịa thông tin; cách kiểm chứng nguồn",
+     "practice": "So sánh câu trả lời với sách giáo khoa",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "🛠️ Project ②: Thử thách bắt lỗi AI",
+     "practice": "Kiểm chứng 10 câu trả lời, ghi nguồn đúng",
+     "is_project": true
+    },
+    {
+     "no": "7",
+     "content": "Gian lận, bản quyền và trích dẫn khi dùng AI",
+     "practice": "Thảo luận tình huống ở trường",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "Nhờ AI giải thích lỗi thay vì xin code",
+     "practice": "Hỏi AI về lỗi trong bài Python của mình",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "🛠️ Project ③: Trợ lý học một môn – kế hoạch",
+     "practice": "Kế hoạch ôn thi vào 10 có AI hỗ trợ",
+     "is_project": true
+    },
+    {
+     "no": "10",
+     "content": "🛠️ Project ③ (tiếp) – quy tắc cá nhân",
+     "practice": "Trình bày kế hoạch và bộ quy tắc dùng AI",
+     "is_project": true
+    }
+   ],
+   "price": 1800000,
+   "prices": {
+    "nhom-5": 1800000,
+    "1-2": 2900000,
+    "1-1": 4300000
+   }
+  },
+  {
+   "code": "9.5",
+   "slug": "lop-9-lap-trinh-game-2d-voi-godot",
+   "name": "Lập trình game 2D với Godot",
+   "grade": 9,
+   "level": 2,
+   "kind": "van-dung",
+   "kind_label": "Vận dụng",
+   "track": "game",
+   "track_label": "Làm game",
+   "sessions": 14,
+   "sessions_note": "14",
+   "prerequisite": "Python Cơ bản 1",
+   "prerequisite_slugs": [
+    "lop-6-python-co-ban-1"
+   ],
+   "recommended": "",
+   "objective": "Scene và Node, GDScript, va chạm, tín hiệu, bản đồ ô, xuất game.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Nhân vật đi 8 hướng"
+    },
+    {
+     "no": 2,
+     "name": "Game nhặt xu"
+    },
+    {
+     "no": 3,
+     "name": "Game vượt ải"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Godot: Scene, Node, chạy game",
+     "practice": "Hiện nhân vật",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "GDScript: biến, hàm, cập nhật mỗi khung hình",
+     "practice": "Nhân vật tự di chuyển",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "Nhận phím và nhân vật có thân va chạm",
+     "practice": "Điều khiển bằng phím",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "🛠️ Project ①: Nhân vật đi 8 hướng",
+     "practice": "Có hoạt ảnh bước đi",
+     "is_project": true
+    },
+    {
+     "no": "5",
+     "content": "Vùng va chạm và tín hiệu",
+     "practice": "Chạm vật thì phản ứng",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "🛠️ Project ②: Game nhặt xu",
+     "practice": "Xu, điểm trên giao diện",
+     "is_project": true
+    },
+    {
+     "no": "7",
+     "content": "Bản đồ ô (TileMap)",
+     "practice": "Vẽ bản đồ",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "Trọng lực và nhảy",
+     "practice": "Game nền tảng cơ bản",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "Kẻ địch đi tuần",
+     "practice": "Kẻ địch qua lại",
+     "is_project": false
+    },
+    {
+     "no": "10",
+     "content": "Chuyển màn",
+     "practice": "Màn 1 sang màn 2",
+     "is_project": false
+    },
+    {
+     "no": "11",
+     "content": "🛠️ Project ③: Game vượt ải – thiết kế màn",
+     "practice": "3 màn chơi",
+     "is_project": true
+    },
+    {
+     "no": "12",
+     "content": "🛠️ Project ③ (tiếp) – âm thanh và menu",
+     "practice": "Nhạc, menu bắt đầu",
+     "is_project": true
+    },
+    {
+     "no": "13",
+     "content": "🛠️ Project ③ (tiếp) – xuất game",
+     "practice": "Bản chạy trên máy tính",
+     "is_project": true
+    },
+    {
+     "no": "14",
+     "content": "🛠️ Project ③ (tiếp) – trình diễn",
+     "practice": "Cùng chơi game của nhau",
+     "is_project": true
+    }
+   ],
+   "price": 2520000,
+   "prices": {
+    "nhom-5": 2520000,
+    "1-2": 4060000,
+    "1-1": 6020000
+   }
+  },
+  {
+   "code": "10.1",
+   "slug": "lop-10-lap-trinh-python-toan-dien",
+   "name": "Lập trình Python toàn diện",
+   "grade": 10,
+   "level": 3,
+   "kind": "can-ban",
+   "kind_label": "Căn bản",
+   "track": "lap-trinh",
+   "track_label": "Viết code",
+   "sessions": 16,
+   "sessions_note": "16",
+   "prerequisite": "Không",
+   "prerequisite_slugs": [],
+   "recommended": "",
+   "objective": "Nắm chắc Python: cấu trúc điều khiển, cấu trúc dữ liệu, hàm, file, ngoại lệ, OOP.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Quản lý chi tiêu (console)"
+    },
+    {
+     "no": 2,
+     "name": "Hangman đọc từ file"
+    },
+    {
+     "no": 3,
+     "name": "Quản lý thư viện"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Cài đặt; print; biến; kiểu dữ liệu",
+     "practice": "Bài tập tính toán",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "input; toán tử; ép kiểu",
+     "practice": "Đổi đơn vị, tính BMI",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "if / elif / else; toán tử logic",
+     "practice": "Xếp loại, tính tiền điện bậc thang",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "while, for, break, continue",
+     "practice": "Bảng cửu chương, menu lặp",
+     "is_project": false
+    },
+    {
+     "no": "5",
+     "content": "🛠️ Project ①: Quản lý chi tiêu (console)",
+     "practice": "Nhập khoản chi, tổng theo ngày, menu",
+     "is_project": true
+    },
+    {
+     "no": "6",
+     "content": "list, tuple; slicing",
+     "practice": "Thống kê điểm",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "dict, set",
+     "practice": "Đếm tần suất từ",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "Hàm; tham số mặc định; phạm vi biến",
+     "practice": "Viết lại Project ① bằng hàm",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "Chuỗi nâng cao; f-string",
+     "practice": "Chuẩn hóa họ tên",
+     "is_project": false
+    },
+    {
+     "no": "10",
+     "content": "Đọc/ghi file; try/except",
+     "practice": "Lưu chi tiêu ra file",
+     "is_project": false
+    },
+    {
+     "no": "11",
+     "content": "🛠️ Project ②: Hangman đọc từ file",
+     "practice": "Kho từ trong file, nhiều cấp độ",
+     "is_project": true
+    },
+    {
+     "no": "12",
+     "content": "Module; JSON",
+     "practice": "Lưu/đọc dữ liệu JSON",
+     "is_project": false
+    },
+    {
+     "no": "13",
+     "content": "OOP: class, đối tượng, thuộc tính, phương thức",
+     "practice": "Class HocSinh",
+     "is_project": false
+    },
+    {
+     "no": "14",
+     "content": "OOP: kế thừa cơ bản",
+     "practice": "Sach → SachDienTu",
+     "is_project": false
+    },
+    {
+     "no": "15",
+     "content": "🛠️ Project ③: Quản lý thư viện",
+     "practice": "Class Book, Library; mượn/trả; lưu JSON",
+     "is_project": true
+    },
+    {
+     "no": "16",
+     "content": "Code review chéo + kiểm tra cuối khóa",
+     "practice": "Trình bày",
+     "is_project": false
+    }
+   ],
+   "price": 3520000,
+   "prices": {
+    "nhom-5": 3520000,
+    "1-2": 5600000,
+    "1-1": 8480000
+   }
+  },
+  {
+   "code": "10.2",
+   "slug": "lop-10-lap-trinh-web-front-end",
+   "name": "Lập trình Web Front-end",
+   "grade": 10,
+   "level": 3,
+   "kind": "can-ban",
+   "kind_label": "Căn bản",
+   "track": "web-app",
+   "track_label": "Web và app",
+   "sessions": 16,
+   "sessions_note": "16",
+   "prerequisite": "Không",
+   "prerequisite_slugs": [],
+   "recommended": "",
+   "objective": "HTML ngữ nghĩa, CSS bố cục, responsive, Tailwind, JavaScript & DOM, Git cơ bản, deploy.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Portfolio responsive"
+    },
+    {
+     "no": 2,
+     "name": "Landing page bằng Tailwind"
+    },
+    {
+     "no": 3,
+     "name": "Web app quản lý thói quen"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "HTML ngữ nghĩa; VS Code; DevTools",
+     "practice": "Trang CV dạng văn bản",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "CSS: selector, box model, đơn vị",
+     "practice": "Trang trí CV",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "Flexbox",
+     "practice": "Thanh menu, thẻ sản phẩm",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "Responsive; media query; mobile-first",
+     "practice": "CV hiển thị tốt trên điện thoại",
+     "is_project": false
+    },
+    {
+     "no": "5",
+     "content": "🛠️ Project ①: Portfolio responsive",
+     "practice": "Giới thiệu, kỹ năng, dự án, liên hệ",
+     "is_project": true
+    },
+    {
+     "no": "6",
+     "content": "CSS Grid",
+     "practice": "Bố cục gallery ảnh",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "Tailwind CSS: utility class",
+     "practice": "Viết lại thẻ sản phẩm bằng Tailwind",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "🛠️ Project ②: Landing page bằng Tailwind",
+     "practice": "Trang giới thiệu sản phẩm/sự kiện",
+     "is_project": true
+    },
+    {
+     "no": "9",
+     "content": "JS: biến, kiểu, điều kiện, vòng lặp",
+     "practice": "Bài tập console",
+     "is_project": false
+    },
+    {
+     "no": "10",
+     "content": "JS: hàm, mảng, object",
+     "practice": "Xử lý danh sách sản phẩm",
+     "is_project": false
+    },
+    {
+     "no": "11",
+     "content": "DOM; sự kiện",
+     "practice": "Menu ẩn/hiện, chuyển tab",
+     "is_project": false
+    },
+    {
+     "no": "12",
+     "content": "Form; kiểm tra dữ liệu nhập",
+     "practice": "Form đăng ký có báo lỗi",
+     "is_project": false
+    },
+    {
+     "no": "13",
+     "content": "localStorage; JSON",
+     "practice": "Lưu cài đặt giao diện sáng/tối",
+     "is_project": false
+    },
+    {
+     "no": "14",
+     "content": "🛠️ Project ③: Web app quản lý thói quen",
+     "practice": "Thêm, đánh dấu, thống kê; lưu dữ liệu",
+     "is_project": true
+    },
+    {
+     "no": "15",
+     "content": "Git & GitHub cơ bản; deploy",
+     "practice": "Đưa Project ③ lên Internet",
+     "is_project": false
+    },
+    {
+     "no": "16",
+     "content": "Kiểm tra cuối khóa",
+     "practice": "Trình bày",
+     "is_project": false
+    }
+   ],
+   "price": 3520000,
+   "prices": {
+    "nhom-5": 3520000,
+    "1-2": 5600000,
+    "1-1": 8480000
+   }
+  },
+  {
+   "code": "10.3",
+   "slug": "lop-10-app-di-dong-co-ban-flutter",
+   "name": "App di động cơ bản (Flutter)",
+   "grade": 10,
+   "level": 3,
+   "kind": "can-ban",
+   "kind_label": "Căn bản",
+   "track": "web-app",
+   "track_label": "Web và app",
+   "sessions": 16,
+   "sessions_note": "16",
+   "prerequisite": "Một ngôn ngữ lập trình (Python Cơ bản 2 hoặc Web Front-end cơ bản (JavaScript))",
+   "prerequisite_slugs": [
+    "lop-8-web-front-end-co-ban-javascript",
+    "lop-7-python-co-ban-2"
+   ],
+   "recommended": "",
+   "objective": "Dart, widget, state, layout, điều hướng, lưu trữ, gọi API.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "App đếm"
+    },
+    {
+     "no": 2,
+     "name": "To-do app"
+    },
+    {
+     "no": 3,
+     "name": "App thời tiết"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Cài Flutter; máy ảo; Dart: biến, kiểu",
+     "practice": "Chương trình Dart đầu tiên",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Dart: hàm, List, Map, class",
+     "practice": "Bài tập Dart",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "Widget; StatelessWidget; Text, Column, Row",
+     "practice": "Màn hình danh thiếp",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "StatefulWidget; setState; 🛠️ Project ①: App đếm",
+     "practice": "Nút tăng/giảm/đặt lại",
+     "is_project": true
+    },
+    {
+     "no": "5",
+     "content": "🛠️ Project ① (tiếp): App máy tính",
+     "practice": "Bàn phím số, 4 phép tính",
+     "is_project": true
+    },
+    {
+     "no": "6",
+     "content": "Layout: Container, Padding, Expanded",
+     "practice": "Giao diện hồ sơ",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "TextField; ListView",
+     "practice": "Danh sách động",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "🛠️ Project ②: To-do app – thêm/xóa",
+     "practice": "Nhập và hiện danh sách",
+     "is_project": true
+    },
+    {
+     "no": "9",
+     "content": "Điều hướng nhiều màn hình",
+     "practice": "Màn hình chi tiết công việc",
+     "is_project": false
+    },
+    {
+     "no": "10",
+     "content": "Lưu trữ cục bộ (shared_preferences)",
+     "practice": "Lưu danh sách",
+     "is_project": false
+    },
+    {
+     "no": "11",
+     "content": "🛠️ Project ② (tiếp)",
+     "practice": "Lưu dữ liệu, sửa, đánh dấu hoàn thành",
+     "is_project": true
+    },
+    {
+     "no": "12",
+     "content": "async; gói http; JSON",
+     "practice": "Gọi API thử",
+     "is_project": false
+    },
+    {
+     "no": "13",
+     "content": "🛠️ Project ③: App thời tiết – gọi API",
+     "practice": "Lấy dự báo theo thành phố",
+     "is_project": true
+    },
+    {
+     "no": "14",
+     "content": "🛠️ Project ③ (tiếp)",
+     "practice": "Giao diện, trạng thái tải/lỗi",
+     "is_project": true
+    },
+    {
+     "no": "15",
+     "content": "Build APK",
+     "practice": "Cài lên điện thoại thật",
+     "is_project": false
+    },
+    {
+     "no": "16",
+     "content": "Kiểm tra cuối khóa",
+     "practice": "Trình diễn",
+     "is_project": false
+    }
+   ],
+   "price": 3520000,
+   "prices": {
+    "nhom-5": 3520000,
+    "1-2": 5600000,
+    "1-1": 8480000
+   }
+  },
+  {
+   "code": "10.4",
+   "slug": "lop-10-ai-ml-co-ban",
+   "name": "AI/ML cơ bản",
+   "grade": 10,
+   "level": 3,
+   "kind": "can-ban",
+   "kind_label": "Căn bản",
+   "track": "ai",
+   "track_label": "AI",
+   "sessions": 14,
+   "sessions_note": "14",
+   "prerequisite": "Lập trình Python toàn diện (hoặc Python Cơ bản 2)",
+   "prerequisite_slugs": [
+    "lop-10-lap-trinh-python-toan-dien",
+    "lop-7-python-co-ban-2"
+   ],
+   "recommended": "",
+   "objective": "Quy trình ML, xử lý dữ liệu, hồi quy, phân loại, đánh giá mô hình. Làm trên Google Colab, chưa đưa mô hình lên Internet.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Dự đoán điểm thi"
+    },
+    {
+     "no": 2,
+     "name": "Lọc email spam"
+    },
+    {
+     "no": 3,
+     "name": "Hệ thống gợi ý phim"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "AI – ML – DL khác nhau thế nào; quy trình ML; Google Colab",
+     "practice": "Chạy notebook đầu tiên",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "NumPy cơ bản",
+     "practice": "Tính toán trên mảng",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "pandas: đọc, khám phá dữ liệu",
+     "practice": "Khám phá dữ liệu điểm thi",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "Trực quan hóa bằng matplotlib",
+     "practice": "Biểu đồ phân bố",
+     "is_project": false
+    },
+    {
+     "no": "5",
+     "content": "Hồi quy tuyến tính: ý tưởng; scikit-learn",
+     "practice": "Dự đoán đơn giản",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "🛠️ Project ①: Dự đoán điểm thi",
+     "practice": "Chia train/test, đo sai số",
+     "is_project": true
+    },
+    {
+     "no": "7",
+     "content": "Phân loại: KNN, cây quyết định",
+     "practice": "Phân loại hoa Iris",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "Đánh giá: accuracy, ma trận nhầm lẫn, overfitting",
+     "practice": "So sánh 2 mô hình",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "Biến văn bản thành số (bag of words)",
+     "practice": "Vector hóa câu",
+     "is_project": false
+    },
+    {
+     "no": "10",
+     "content": "🛠️ Project ②: Lọc email spam",
+     "practice": "Naive Bayes, đánh giá",
+     "is_project": true
+    },
+    {
+     "no": "11",
+     "content": "Độ tương đồng; gợi ý theo nội dung",
+     "practice": "Tìm phim giống nhau",
+     "is_project": false
+    },
+    {
+     "no": "12",
+     "content": "🛠️ Project ③: Hệ thống gợi ý phim",
+     "practice": "Gợi ý theo thể loại, mô tả",
+     "is_project": true
+    },
+    {
+     "no": "13",
+     "content": "Đạo đức dữ liệu; thiên lệch",
+     "practice": "Phân tích ví dụ thực tế",
+     "is_project": false
+    },
+    {
+     "no": "14",
+     "content": "Kiểm tra cuối khóa",
+     "practice": "Trình bày 3 project",
+     "is_project": false
+    }
+   ],
+   "price": 3080000,
+   "prices": {
+    "nhom-5": 3080000,
+    "1-2": 4900000,
+    "1-1": 7420000
+   }
+  },
+  {
+   "code": "10.5",
+   "slug": "lop-10-c-lap-trinh-thi-dau",
+   "name": "C++ Lập trình thi đấu",
+   "grade": 10,
+   "level": 3,
+   "kind": "luyen-thi",
+   "kind_label": "Luyện thi",
+   "track": "luyen-thi",
+   "track_label": "Luyện thi",
+   "sessions": 24,
+   "sessions_note": "24",
+   "prerequisite": "C++ Thuật toán / Luyện thi HSG, chuyên Tin hoặc kiểm tra đầu vào",
+   "prerequisite_slugs": [
+    "lop-9-c-thuat-toan-luyen-thi-hsg-chuyen-tin"
+   ],
+   "recommended": "",
+   "objective": "Thuật toán ở mức HSG tỉnh/quốc gia.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Thi mini"
+    },
+    {
+     "no": 2,
+     "name": "Bộ bài quy hoạch động"
+    },
+    {
+     "no": 3,
+     "name": "Thi thử"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Ôn C++; nhập/xuất nhanh; kiểu dữ liệu",
+     "practice": "Bài khởi động",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Độ phức tạp; vector, sort",
+     "practice": "5 bài",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "Số học: sàng, modulo, lũy thừa nhanh",
+     "practice": "5 bài",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "Tổng tiền tố 1D/2D",
+     "practice": "5 bài",
+     "is_project": false
+    },
+    {
+     "no": "5",
+     "content": "Tìm kiếm nhị phân trên đáp án",
+     "practice": "5 bài",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "Hai con trỏ",
+     "practice": "5 bài",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "🛠️ Project ①: Thi mini – bộ bài cơ bản",
+     "practice": "8 bài",
+     "is_project": true
+    },
+    {
+     "no": "8",
+     "content": "STL: set, map, priority_queue",
+     "practice": "5 bài",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "Stack, queue, deque",
+     "practice": "5 bài",
+     "is_project": false
+    },
+    {
+     "no": "10",
+     "content": "Đệ quy; quay lui",
+     "practice": "5 bài",
+     "is_project": false
+    },
+    {
+     "no": "11",
+     "content": "Tham lam",
+     "practice": "5 bài",
+     "is_project": false
+    },
+    {
+     "no": "12",
+     "content": "Quy hoạch động cơ bản",
+     "practice": "5 bài",
+     "is_project": false
+    },
+    {
+     "no": "13",
+     "content": "Quy hoạch động: cái túi, LIS, LCS",
+     "practice": "5 bài",
+     "is_project": false
+    },
+    {
+     "no": "14",
+     "content": "Quy hoạch động trên lưới",
+     "practice": "5 bài",
+     "is_project": false
+    },
+    {
+     "no": "15",
+     "content": "🛠️ Project ②: Bộ bài quy hoạch động",
+     "practice": "8 bài",
+     "is_project": true
+    },
+    {
+     "no": "16",
+     "content": "Đồ thị: biểu diễn; DFS",
+     "practice": "5 bài",
+     "is_project": false
+    },
+    {
+     "no": "17",
+     "content": "BFS",
+     "practice": "5 bài",
+     "is_project": false
+    },
+    {
+     "no": "18",
+     "content": "Dijkstra",
+     "practice": "5 bài",
+     "is_project": false
+    },
+    {
+     "no": "19",
+     "content": "DSU; cây khung nhỏ nhất",
+     "practice": "5 bài",
+     "is_project": false
+    },
+    {
+     "no": "20",
+     "content": "Cây: DFS trên cây",
+     "practice": "5 bài",
+     "is_project": false
+    },
+    {
+     "no": "21",
+     "content": "🛠️ Project ③: Thi thử 1",
+     "practice": "Đề HSG tỉnh",
+     "is_project": true
+    },
+    {
+     "no": "22",
+     "content": "🛠️ Project ③: Thi thử 2",
+     "practice": "Đề HSG tỉnh nâng cao",
+     "is_project": true
+    },
+    {
+     "no": "23",
+     "content": "🛠️ Project ③: Thi thử 3",
+     "practice": "Đề chọn đội tuyển",
+     "is_project": true
+    },
+    {
+     "no": "24",
+     "content": "Chữa đề + chiến thuật",
+     "practice": "Tổng kết",
+     "is_project": false
+    }
+   ],
+   "price": 5280000,
+   "prices": {
+    "nhom-5": 5280000,
+    "1-2": 8400000,
+    "1-1": 12720000
+   }
+  },
+  {
+   "code": "11.1",
+   "slug": "lop-11-web-full-stack-co-ban",
+   "name": "Web Full-stack cơ bản",
+   "grade": 11,
+   "level": 3,
+   "kind": "nang-cao",
+   "kind_label": "Nâng cao",
+   "track": "web-app",
+   "track_label": "Web và app",
+   "sessions": 20,
+   "sessions_note": "20",
+   "prerequisite": "Lập trình Web Front-end",
+   "prerequisite_slugs": [
+    "lop-10-lap-trinh-web-front-end"
+   ],
+   "recommended": "",
+   "objective": "React, backend, REST API, cơ sở dữ liệu, xác thực, phân quyền, deploy.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Blog cá nhân"
+    },
+    {
+     "no": 2,
+     "name": "App ghi chú có đăng nhập"
+    },
+    {
+     "no": 3,
+     "name": "Web bán hàng mini"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Ôn JS ES6: arrow function, destructuring, module, async",
+     "practice": "Bài tập ES6",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "React: component, JSX; tạo dự án với Vite",
+     "practice": "Component thẻ hồ sơ",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "Props, state",
+     "practice": "Bộ đếm, thẻ sản phẩm",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "Hiển thị danh sách; sự kiện; form",
+     "practice": "Form thêm mục",
+     "is_project": false
+    },
+    {
+     "no": "5",
+     "content": "🛠️ Project ①: Blog cá nhân – danh sách bài",
+     "practice": "Dữ liệu bài viết tĩnh",
+     "is_project": true
+    },
+    {
+     "no": "6",
+     "content": "React Router",
+     "practice": "Trang chi tiết bài viết",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "🛠️ Project ① (tiếp)",
+     "practice": "Hoàn thiện, deploy",
+     "is_project": true
+    },
+    {
+     "no": "8",
+     "content": "Backend là gì; Node.js, Express: route, JSON",
+     "practice": "API “Xin chào”",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "REST API: CRUD",
+     "practice": "API quản lý ghi chú (lưu trong bộ nhớ)",
+     "is_project": false
+    },
+    {
+     "no": "10",
+     "content": "Cơ sở dữ liệu; SQL cơ bản",
+     "practice": "Tạo bảng, truy vấn",
+     "is_project": false
+    },
+    {
+     "no": "11",
+     "content": "Supabase: bảng, truy vấn từ React",
+     "practice": "Đọc/ghi dữ liệu từ giao diện",
+     "is_project": false
+    },
+    {
+     "no": "12",
+     "content": "Xác thực: đăng ký, đăng nhập",
+     "practice": "Trang đăng nhập",
+     "is_project": false
+    },
+    {
+     "no": "13",
+     "content": "🛠️ Project ②: App ghi chú có đăng nhập",
+     "practice": "CRUD ghi chú",
+     "is_project": true
+    },
+    {
+     "no": "14",
+     "content": "🛠️ Project ② (tiếp) – phân quyền (RLS)",
+     "practice": "Mỗi người chỉ thấy ghi chú của mình",
+     "is_project": true
+    },
+    {
+     "no": "15",
+     "content": "Thiết kế CSDL nhiều bảng: quan hệ",
+     "practice": "Sơ đồ sản phẩm – đơn hàng",
+     "is_project": false
+    },
+    {
+     "no": "16",
+     "content": "🛠️ Project ③: Web bán hàng mini – sản phẩm, giỏ hàng",
+     "practice": "Danh sách sản phẩm, giỏ hàng",
+     "is_project": true
+    },
+    {
+     "no": "17",
+     "content": "🛠️ Project ③ (tiếp)",
+     "practice": "Đặt hàng, trang quản trị",
+     "is_project": true
+    },
+    {
+     "no": "18",
+     "content": "Bảo mật cơ bản: biến môi trường, giấu khóa bí mật, kiểm tra dữ liệu nhập",
+     "practice": "Rà soát bảo mật Project ③",
+     "is_project": false
+    },
+    {
+     "no": "19",
+     "content": "Deploy (Vercel); kiểm thử",
+     "practice": "Đưa Project ③ lên Internet",
+     "is_project": false
+    },
+    {
+     "no": "20",
+     "content": "Kiểm tra cuối khóa",
+     "practice": "Demo",
+     "is_project": false
+    }
+   ],
+   "price": 4400000,
+   "prices": {
+    "nhom-5": 4400000,
+    "1-2": 7000000,
+    "1-1": 10600000
+   }
+  },
+  {
+   "code": "11.2",
+   "slug": "lop-11-app-di-dong-nang-cao-flutter",
+   "name": "App di động nâng cao (Flutter)",
+   "grade": 11,
+   "level": 3,
+   "kind": "nang-cao",
+   "kind_label": "Nâng cao",
+   "track": "web-app",
+   "track_label": "Web và app",
+   "sessions": 16,
+   "sessions_note": "16",
+   "prerequisite": "App di động cơ bản (Flutter)",
+   "prerequisite_slugs": [
+    "lop-10-app-di-dong-co-ban-flutter"
+   ],
+   "recommended": "",
+   "objective": "Quản lý state, CSDL cục bộ, Firebase, realtime, phát hành app.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "App học từ vựng"
+    },
+    {
+     "no": 2,
+     "name": "App chat"
+    },
+    {
+     "no": 3,
+     "name": "Phát hành app"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Quản lý state (Provider)",
+     "practice": "Giỏ hàng dùng chung nhiều màn hình",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Kiến trúc thư mục; model",
+     "practice": "Tổ chức lại dự án cũ",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "SQLite (sqflite)",
+     "practice": "CRUD cục bộ",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "🛠️ Project ①: App học từ vựng – CRUD",
+     "practice": "Thêm/sửa/xóa từ",
+     "is_project": true
+    },
+    {
+     "no": "5",
+     "content": "🛠️ Project ① (tiếp)",
+     "practice": "Flashcard, chế độ ôn tập",
+     "is_project": true
+    },
+    {
+     "no": "6",
+     "content": "Firebase: cài đặt; đăng nhập (Auth)",
+     "practice": "Đăng nhập bằng email",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "Firestore: đọc/ghi",
+     "practice": "Lưu hồ sơ người dùng",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "Dữ liệu realtime (Stream)",
+     "practice": "Danh sách tự cập nhật",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "🛠️ Project ②: App chat – đăng nhập, phòng chat",
+     "practice": "Danh sách phòng",
+     "is_project": true
+    },
+    {
+     "no": "10",
+     "content": "🛠️ Project ② (tiếp)",
+     "practice": "Nhắn tin realtime",
+     "is_project": true
+    },
+    {
+     "no": "11",
+     "content": "Chọn ảnh; Firebase Storage",
+     "practice": "Gửi ảnh trong chat",
+     "is_project": false
+    },
+    {
+     "no": "12",
+     "content": "Thông báo đẩy cơ bản",
+     "practice": "Báo tin nhắn mới",
+     "is_project": false
+    },
+    {
+     "no": "13",
+     "content": "Icon, màn hình chờ; tối ưu",
+     "practice": "Hoàn thiện giao diện",
+     "is_project": false
+    },
+    {
+     "no": "14",
+     "content": "🛠️ Project ③: Phát hành app – build bản release",
+     "practice": "Ký app, build bản phát hành",
+     "is_project": true
+    },
+    {
+     "no": "15",
+     "content": "🛠️ Project ③ (tiếp)",
+     "practice": "Đưa lên Google Play (thử nghiệm nội bộ, dùng tài khoản trung tâm)",
+     "is_project": true
+    },
+    {
+     "no": "16",
+     "content": "Kiểm tra cuối khóa",
+     "practice": "Demo",
+     "is_project": false
+    }
+   ],
+   "price": 3520000,
+   "prices": {
+    "nhom-5": 3520000,
+    "1-2": 5600000,
+    "1-1": 8480000
+   }
+  },
+  {
+   "code": "11.3",
+   "slug": "lop-11-machine-learning-deep-learning-nhap-mon",
+   "name": "Machine Learning & Deep Learning nhập môn",
+   "grade": 11,
+   "level": 3,
+   "kind": "nang-cao",
+   "kind_label": "Nâng cao",
+   "track": "ai",
+   "track_label": "AI",
+   "sessions": 18,
+   "sessions_note": "18",
+   "prerequisite": "AI/ML cơ bản",
+   "prerequisite_slugs": [
+    "lop-10-ai-ml-co-ban"
+   ],
+   "recommended": "",
+   "objective": "Mạng nơ-ron, CNN, transfer learning, xử lý ngôn ngữ tự nhiên. Demo chạy trên máy; muốn đưa lên Internet cần học Web Full-stack cơ bản.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Nhận diện chữ số viết tay"
+    },
+    {
+     "no": 2,
+     "name": "Phân loại ảnh"
+    },
+    {
+     "no": 3,
+     "name": "Phân tích cảm xúc bình luận tiếng Việt"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Ôn ML; NumPy nâng cao",
+     "practice": "Bài tập ma trận",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Nơ-ron, mạng nơ-ron: ý tưởng",
+     "practice": "Mô phỏng trên TensorFlow Playground",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "Hàm mất mát; gradient descent (trực quan)",
+     "practice": "Tự cài đặt gradient descent đơn giản",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "Keras/PyTorch: mạng đầu tiên",
+     "practice": "Mạng phân loại đơn giản",
+     "is_project": false
+    },
+    {
+     "no": "5",
+     "content": "Dữ liệu MNIST; chuẩn hóa",
+     "practice": "Chuẩn bị dữ liệu",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "🛠️ Project ①: Nhận diện chữ số viết tay",
+     "practice": "Huấn luyện, đánh giá",
+     "is_project": true
+    },
+    {
+     "no": "7",
+     "content": "🛠️ Project ① (tiếp) – demo Gradio chạy trên máy",
+     "practice": "Vẽ chữ số → mô hình đoán",
+     "is_project": true
+    },
+    {
+     "no": "8",
+     "content": "CNN: tích chập, pooling",
+     "practice": "CNN cho MNIST",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "Tăng cường dữ liệu; overfitting; dropout",
+     "practice": "So sánh trước/sau",
+     "is_project": false
+    },
+    {
+     "no": "10",
+     "content": "🛠️ Project ②: Phân loại ảnh – tự thu thập dữ liệu",
+     "practice": "Thu ảnh, gán nhãn",
+     "is_project": true
+    },
+    {
+     "no": "11",
+     "content": "Transfer learning",
+     "practice": "Dùng mô hình huấn luyện sẵn",
+     "is_project": false
+    },
+    {
+     "no": "12",
+     "content": "🛠️ Project ② (tiếp)",
+     "practice": "Huấn luyện, đánh giá, demo",
+     "is_project": true
+    },
+    {
+     "no": "13",
+     "content": "NLP: token, embedding",
+     "practice": "Trực quan hóa embedding",
+     "is_project": false
+    },
+    {
+     "no": "14",
+     "content": "Dữ liệu tiếng Việt; tách từ",
+     "practice": "Làm sạch bình luận",
+     "is_project": false
+    },
+    {
+     "no": "15",
+     "content": "🛠️ Project ③: Phân tích cảm xúc bình luận tiếng Việt – mô hình cơ bản",
+     "practice": "Baseline",
+     "is_project": true
+    },
+    {
+     "no": "16",
+     "content": "🛠️ Project ③ (tiếp) – mô hình huấn luyện sẵn",
+     "practice": "So sánh với baseline",
+     "is_project": true
+    },
+    {
+     "no": "17",
+     "content": "Demo bằng Gradio chạy trên máy",
+     "practice": "Giao diện thử mô hình cho cả lớp dùng thử",
+     "is_project": false
+    },
+    {
+     "no": "18",
+     "content": "Kiểm tra cuối khóa",
+     "practice": "Trình bày",
+     "is_project": false
+    }
+   ],
+   "price": 3960000,
+   "prices": {
+    "nhom-5": 3960000,
+    "1-2": 6300000,
+    "1-1": 9540000
+   }
+  },
+  {
+   "code": "11.4",
+   "slug": "lop-11-ung-dung-ai-voi-api-llm",
+   "name": "Ứng dụng AI với API LLM",
+   "grade": 11,
+   "level": 3,
+   "kind": "nang-cao",
+   "kind_label": "Nâng cao",
+   "track": "ai",
+   "track_label": "AI",
+   "sessions": 12,
+   "sessions_note": "12",
+   "prerequisite": "Lập trình Python toàn diện + Lập trình Web Front-end",
+   "prerequisite_slugs": [
+    "lop-10-lap-trinh-python-toan-dien",
+    "lop-10-lap-trinh-web-front-end"
+   ],
+   "recommended": "",
+   "objective": "Gọi API LLM, prompt hệ thống, đầu ra có cấu trúc, embedding, RAG; đưa chatbot lên Internet có giấu khóa API.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Chatbot dòng lệnh"
+    },
+    {
+     "no": 2,
+     "name": "Trợ lý môn học trên web"
+    },
+    {
+     "no": 3,
+     "name": "Chatbot hỏi đáp theo tài liệu"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "LLM là gì; token; giới hạn; chi phí; giữ khóa API an toàn",
+     "practice": "Ước tính chi phí",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Gọi API lần đầu; system prompt",
+     "practice": "Chatbot trả lời 1 câu",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "🛠️ Project ①: Chatbot dòng lệnh",
+     "practice": "Lưu lịch sử hội thoại",
+     "is_project": true
+    },
+    {
+     "no": "4",
+     "content": "Tham số (temperature, max tokens); streaming",
+     "practice": "So sánh câu trả lời",
+     "is_project": false
+    },
+    {
+     "no": "5",
+     "content": "Giao diện web với Streamlit/Gradio",
+     "practice": "Khung chat trên web",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "🛠️ Project ②: Trợ lý môn học trên web",
+     "practice": "System prompt chuyên môn, giao diện chat",
+     "is_project": true
+    },
+    {
+     "no": "7",
+     "content": "Đầu ra có cấu trúc (JSON)",
+     "practice": "Tạo bộ câu hỏi trắc nghiệm dạng JSON",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "Embedding; tìm kiếm theo ngữ nghĩa",
+     "practice": "Tìm đoạn văn liên quan",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "RAG: chia nhỏ tài liệu, truy xuất, ghép ngữ cảnh",
+     "practice": "RAG trên 1 file PDF",
+     "is_project": false
+    },
+    {
+     "no": "10",
+     "content": "🛠️ Project ③: Chatbot hỏi đáp theo tài liệu",
+     "practice": "Hỏi đáp nội quy/tài liệu môn học",
+     "is_project": true
+    },
+    {
+     "no": "11",
+     "content": "Đánh giá câu trả lời; trích nguồn; hạn chế bịa",
+     "practice": "Bộ câu hỏi kiểm thử",
+     "is_project": false
+    },
+    {
+     "no": "12",
+     "content": "Đưa chatbot lên Internet: khóa API để ở máy chủ, giới hạn số lượt hỏi",
+     "practice": "Chatbot hỏi đáp có địa chỉ web riêng, demo",
+     "is_project": false
+    }
+   ],
+   "price": 2640000,
+   "prices": {
+    "nhom-5": 2640000,
+    "1-2": 4200000,
+    "1-1": 6360000
+   }
+  },
+  {
+   "code": "11.5",
+   "slug": "lop-11-ai-agent-no-code-n8n",
+   "name": "AI Agent no-code (n8n)",
+   "grade": 11,
+   "level": 3,
+   "kind": "van-dung",
+   "kind_label": "Vận dụng",
+   "track": "ai",
+   "track_label": "AI",
+   "sessions": 10,
+   "sessions_note": "10",
+   "prerequisite": "Lập trình Web Front-end (hiểu HTTP, JSON, webhook)",
+   "prerequisite_slugs": [
+    "lop-10-lap-trinh-web-front-end"
+   ],
+   "recommended": "",
+   "objective": "Tự động hóa quy trình, kết nối dịch vụ, agent có công cụ và bộ nhớ.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Tóm tắt tin tức gửi email"
+    },
+    {
+     "no": 2,
+     "name": "Trợ lý nhắc lịch học, deadline"
+    },
+    {
+     "no": 3,
+     "name": "Tự trả lời tin nhắn fanpage"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Agent là gì; tự động hóa; giao diện n8n; trigger, node",
+     "practice": "Workflow đầu tiên",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Kết nối dịch vụ: RSS, email; dữ liệu JSON giữa các node",
+     "practice": "Đọc tin RSS",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "🛠️ Project ①: Tóm tắt tin tức gửi email",
+     "practice": "Node LLM tóm tắt, gửi mỗi sáng",
+     "is_project": true
+    },
+    {
+     "no": "4",
+     "content": "Điều kiện, rẽ nhánh, lặp trong workflow",
+     "practice": "Lọc tin theo chủ đề",
+     "is_project": false
+    },
+    {
+     "no": "5",
+     "content": "Google Calendar / Sheets",
+     "practice": "Đọc lịch, ghi bảng tính",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "🛠️ Project ②: Trợ lý nhắc lịch học, deadline",
+     "practice": "Nhắc qua email/Telegram",
+     "is_project": true
+    },
+    {
+     "no": "7",
+     "content": "Node AI Agent: công cụ, bộ nhớ",
+     "practice": "Agent tra lịch và trả lời",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "Webhook; kết nối Telegram/Messenger",
+     "practice": "Bot nhận tin nhắn",
+     "is_project": false
+    },
+    {
+     "no": "9",
+     "content": "🛠️ Project ③: Tự trả lời tin nhắn fanpage",
+     "practice": "Trả lời theo bộ câu hỏi thường gặp",
+     "is_project": true
+    },
+    {
+     "no": "10",
+     "content": "Giám sát, xử lý lỗi",
+     "practice": "Demo",
+     "is_project": false
+    }
+   ],
+   "price": 2200000,
+   "prices": {
+    "nhom-5": 2200000,
+    "1-2": 3500000,
+    "1-1": 5300000
+   }
+  },
+  {
+   "code": "11.6",
+   "slug": "lop-11-khoa-hoc-du-lieu",
+   "name": "Khoa học dữ liệu",
+   "grade": 11,
+   "level": 3,
+   "kind": "van-dung",
+   "kind_label": "Vận dụng",
+   "track": "ai",
+   "track_label": "AI",
+   "sessions": 14,
+   "sessions_note": "14",
+   "prerequisite": "Lập trình Python toàn diện",
+   "prerequisite_slugs": [
+    "lop-10-lap-trinh-python-toan-dien"
+   ],
+   "recommended": "",
+   "objective": "Làm sạch, phân tích, trực quan hóa, kể chuyện bằng dữ liệu.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Phân tích thời tiết"
+    },
+    {
+     "no": 2,
+     "name": "Dashboard điểm thi (Streamlit)"
+    },
+    {
+     "no": 3,
+     "name": "Báo cáo dữ liệu tự chọn"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Quy trình khoa học dữ liệu; Jupyter",
+     "practice": "Khám phá bộ dữ liệu mẫu",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "pandas: Series, DataFrame",
+     "practice": "Lọc, sắp xếp",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "Làm sạch dữ liệu: thiếu, trùng, sai định dạng",
+     "practice": "Làm sạch dữ liệu thời tiết",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "🛠️ Project ①: Phân tích thời tiết",
+     "practice": "groupby theo tháng, mùa",
+     "is_project": true
+    },
+    {
+     "no": "5",
+     "content": "Trực quan hóa: matplotlib/seaborn",
+     "practice": "5 loại biểu đồ",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "Thống kê mô tả",
+     "practice": "Trung bình, trung vị, độ lệch chuẩn",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "Tương quan",
+     "practice": "Giờ học và điểm số",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "🛠️ Project ②: Dashboard điểm thi (Streamlit)",
+     "practice": "Bộ lọc, biểu đồ tương tác",
+     "is_project": true
+    },
+    {
+     "no": "9",
+     "content": "Gộp bảng (merge)",
+     "practice": "Ghép 2 nguồn dữ liệu",
+     "is_project": false
+    },
+    {
+     "no": "10",
+     "content": "Kể chuyện bằng dữ liệu",
+     "practice": "Viết nhận định từ biểu đồ",
+     "is_project": false
+    },
+    {
+     "no": "11",
+     "content": "🛠️ Project ③: Báo cáo dữ liệu tự chọn – câu hỏi & dữ liệu",
+     "practice": "Chọn đề tài",
+     "is_project": true
+    },
+    {
+     "no": "12",
+     "content": "🛠️ Project ③ (tiếp)",
+     "practice": "Phân tích",
+     "is_project": true
+    },
+    {
+     "no": "13",
+     "content": "🛠️ Project ③ (tiếp)",
+     "practice": "Viết báo cáo",
+     "is_project": true
+    },
+    {
+     "no": "14",
+     "content": "Kiểm tra cuối khóa",
+     "practice": "Trình bày",
+     "is_project": false
+    }
+   ],
+   "price": 3080000,
+   "prices": {
+    "nhom-5": 3080000,
+    "1-2": 4900000,
+    "1-1": 7420000
+   }
+  },
+  {
+   "code": "12.1",
+   "slug": "lop-12-vibe-coding-build-ship",
+   "name": "Vibe Coding: Build & Ship",
+   "grade": 12,
+   "level": 3,
+   "kind": "nang-cao",
+   "kind_label": "Nâng cao",
+   "track": "ai",
+   "track_label": "AI",
+   "sessions": 16,
+   "sessions_note": "16",
+   "prerequisite": "Web Full-stack cơ bản + App di động cơ bản (Flutter) + Lập trình Python toàn diện",
+   "prerequisite_slugs": [
+    "lop-10-app-di-dong-co-ban-flutter",
+    "lop-10-lap-trinh-python-toan-dien",
+    "lop-11-ung-dung-ai-voi-api-llm",
+    "lop-11-web-full-stack-co-ban",
+    "lop-10-ai-ml-co-ban"
+   ],
+   "recommended": "AI/ML cơ bản, Ứng dụng AI với API LLM",
+   "objective": "Dùng AI để xây sản phẩm nhanh, với học sinh là người đặc tả, đọc hiểu, kiểm tra và chịu trách nhiệm về code.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Web app nhỏ"
+    },
+    {
+     "no": 2,
+     "name": "App full-stack"
+    },
+    {
+     "no": 3,
+     "name": "App di động + backend + AI"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Vibe coding là gì; điểm mạnh và giới hạn; vai trò của lập trình viên; cài công cụ (Cursor/Claude Code), Git",
+     "practice": "Tạo dự án đầu tiên bằng AI",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Viết đặc tả (spec) và prompt cho code; chia nhỏ nhiệm vụ",
+     "practice": "Viết spec cho 1 web app nhỏ",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "🛠️ Project ①: Web app nhỏ – tạo bằng AI",
+     "practice": "AI sinh code theo spec",
+     "is_project": true
+    },
+    {
+     "no": "4",
+     "content": "🛠️ Project ① (tiếp) – review code AI",
+     "practice": "Đọc, giải thích, tìm lỗi, sửa tay, so với kiến thức đã học",
+     "is_project": true
+    },
+    {
+     "no": "5",
+     "content": "Quy trình Git với AI: commit nhỏ, hoàn tác khi AI làm sai",
+     "practice": "Thực hành rollback",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "Debug cùng AI: đọc lỗi, cung cấp đúng ngữ cảnh",
+     "practice": "Sửa 5 lỗi được cài sẵn",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "🛠️ Project ②: App full-stack – spec, thiết kế CSDL",
+     "practice": "Tự thiết kế CSDL trước khi nhờ AI",
+     "is_project": true
+    },
+    {
+     "no": "8",
+     "content": "🛠️ Project ② (tiếp) – backend + xác thực",
+     "practice": "Kiểm tra phân quyền",
+     "is_project": true
+    },
+    {
+     "no": "9",
+     "content": "🛠️ Project ② (tiếp) – frontend + kiểm thử",
+     "practice": "Viết test cho chức năng chính",
+     "is_project": true
+    },
+    {
+     "no": "10",
+     "content": "Bảo mật code do AI viết: lộ khóa, phân quyền, dữ liệu đầu vào; deploy",
+     "practice": "Rà soát + deploy Project ②",
+     "is_project": false
+    },
+    {
+     "no": "11",
+     "content": "🛠️ Project ③: App di động + backend + AI – spec",
+     "practice": "Spec, kiến trúc",
+     "is_project": true
+    },
+    {
+     "no": "12",
+     "content": "🛠️ Project ③ (tiếp) – app di động",
+     "practice": "Màn hình chính",
+     "is_project": true
+    },
+    {
+     "no": "13",
+     "content": "🛠️ Project ③ (tiếp) – tích hợp API LLM",
+     "practice": "Tính năng AI trong app",
+     "is_project": true
+    },
+    {
+     "no": "14",
+     "content": "🛠️ Project ③ (tiếp) – thử với người dùng thật",
+     "practice": "Thu phản hồi",
+     "is_project": true
+    },
+    {
+     "no": "15",
+     "content": "Sửa theo phản hồi; phát hành",
+     "practice": "Bản phát hành",
+     "is_project": false
+    },
+    {
+     "no": "16",
+     "content": "Demo day",
+     "practice": "Trình bày trước phụ huynh, khách mời",
+     "is_project": false
+    }
+   ],
+   "price": 3520000,
+   "prices": {
+    "nhom-5": 3520000,
+    "1-2": 5600000,
+    "1-1": 8480000
+   }
+  },
+  {
+   "code": "12.2",
+   "slug": "lop-12-ai-agent-voi-code",
+   "name": "AI Agent với code",
+   "grade": 12,
+   "level": 3,
+   "kind": "nang-cao",
+   "kind_label": "Nâng cao",
+   "track": "ai",
+   "track_label": "AI",
+   "sessions": 16,
+   "sessions_note": "16",
+   "prerequisite": "Ứng dụng AI với API LLM + Web Full-stack cơ bản",
+   "prerequisite_slugs": [
+    "lop-11-ung-dung-ai-voi-api-llm",
+    "lop-11-web-full-stack-co-ban"
+   ],
+   "recommended": "",
+   "objective": "Tool use, vòng lặp agent, bộ nhớ, RAG, MCP, nhiều agent, an toàn agent.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Agent dùng công cụ"
+    },
+    {
+     "no": 2,
+     "name": "Agent tra cứu tài liệu trường"
+    },
+    {
+     "no": 3,
+     "name": "Hệ thống nhiều agent"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Agent = LLM + công cụ + vòng lặp; ôn API",
+     "practice": "Phân tích 1 agent mẫu",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Tool use / function calling",
+     "practice": "Agent có công cụ máy tính",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "🛠️ Project ①: Agent dùng công cụ",
+     "practice": "Tra thời tiết, tính toán, tra ngày",
+     "is_project": true
+    },
+    {
+     "no": "4",
+     "content": "Tự viết vòng lặp agent; xử lý lỗi công cụ",
+     "practice": "Agent tự thử lại khi lỗi",
+     "is_project": false
+    },
+    {
+     "no": "5",
+     "content": "Bộ nhớ ngắn hạn/dài hạn",
+     "practice": "Agent nhớ sở thích người dùng",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "RAG nâng cao; cơ sở dữ liệu vector",
+     "practice": "Nạp tài liệu vào vector DB",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "🛠️ Project ②: Agent tra cứu tài liệu trường – nạp dữ liệu",
+     "practice": "Quy chế, thời khóa biểu",
+     "is_project": true
+    },
+    {
+     "no": "8",
+     "content": "🛠️ Project ② (tiếp)",
+     "practice": "Agent tự quyết định khi nào tra cứu; trích nguồn",
+     "is_project": true
+    },
+    {
+     "no": "9",
+     "content": "Framework: LangGraph / Agent SDK",
+     "practice": "Viết lại Project ① bằng framework",
+     "is_project": false
+    },
+    {
+     "no": "10",
+     "content": "MCP: khái niệm; dùng MCP server có sẵn",
+     "practice": "Kết nối agent với MCP server",
+     "is_project": false
+    },
+    {
+     "no": "11",
+     "content": "Tự viết MCP server",
+     "practice": "MCP server cung cấp dữ liệu lớp học",
+     "is_project": false
+    },
+    {
+     "no": "12",
+     "content": "Nhiều agent phối hợp: phân vai",
+     "practice": "Agent nghiên cứu + agent viết",
+     "is_project": false
+    },
+    {
+     "no": "13",
+     "content": "🛠️ Project ③: Hệ thống nhiều agent",
+     "practice": "Nghiên cứu → viết → kiểm tra",
+     "is_project": true
+    },
+    {
+     "no": "14",
+     "content": "🛠️ Project ③ (tiếp)",
+     "practice": "Kết nối MCP server tự viết",
+     "is_project": true
+    },
+    {
+     "no": "15",
+     "content": "An toàn agent: giới hạn quyền, xác nhận trước khi hành động, prompt injection; đánh giá agent",
+     "practice": "Kiểm thử tấn công + vá lỗi",
+     "is_project": false
+    },
+    {
+     "no": "16",
+     "content": "Kiểm tra cuối khóa",
+     "practice": "Demo",
+     "is_project": false
+    }
+   ],
+   "price": 3520000,
+   "prices": {
+    "nhom-5": 3520000,
+    "1-2": 5600000,
+    "1-1": 8480000
+   }
+  },
+  {
+   "code": "12.3",
+   "slug": "lop-12-du-an-capstone-startup-mini",
+   "name": "Dự án Capstone / Startup mini",
+   "grade": 12,
+   "level": 3,
+   "kind": "nang-cao",
+   "kind_label": "Nâng cao",
+   "track": "du-an",
+   "track_label": "Dự án cuối cấp",
+   "sessions": 16,
+   "sessions_note": "16 (12–20 tùy dự án)",
+   "prerequisite": "ít nhất 2 khóa của lớp 11, trong đó có Web Full-stack cơ bản nếu sản phẩm có AI và đưa lên Internet",
+   "prerequisite_slugs": [
+    "lop-11-web-full-stack-co-ban"
+   ],
+   "recommended": "",
+   "objective": "Một sản phẩm thật, đi đủ quy trình từ ý tưởng đến demo.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Prototype"
+    },
+    {
+     "no": 2,
+     "name": "Xây MVP"
+    },
+    {
+     "no": 3,
+     "name": "Demo day"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Tìm vấn đề; phỏng vấn người dùng",
+     "practice": "Danh sách vấn đề",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Chọn ý tưởng, chọn công nghệ",
+     "practice": "Bản đề xuất",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "Đặc tả; wireframe",
+     "practice": "Spec + wireframe",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "🛠️ Giai đoạn ①: Prototype",
+     "practice": "Bản mẫu bấm thử được",
+     "is_project": true
+    },
+    {
+     "no": "5",
+     "content": "Thử prototype với người dùng",
+     "practice": "Phản hồi",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "Kế hoạch MVP; chia việc (Kanban)",
+     "practice": "Backlog",
+     "is_project": false
+    },
+    {
+     "no": "7–11",
+     "content": "🛠️ Giai đoạn ②: Xây MVP (5 sprint)",
+     "practice": "Mỗi buổi demo tiến độ",
+     "is_project": true
+    },
+    {
+     "no": "12",
+     "content": "Kiểm thử, sửa lỗi",
+     "practice": "Bản ổn định",
+     "is_project": false
+    },
+    {
+     "no": "13",
+     "content": "Deploy",
+     "practice": "Sản phẩm chạy online",
+     "is_project": false
+    },
+    {
+     "no": "14",
+     "content": "Pitch deck",
+     "practice": "Slide thuyết trình",
+     "is_project": false
+    },
+    {
+     "no": "15",
+     "content": "Tổng duyệt",
+     "practice": "Luyện thuyết trình",
+     "is_project": false
+    },
+    {
+     "no": "16",
+     "content": "🛠️ Giai đoạn ③: Demo day",
+     "practice": "Trình bày trước hội đồng",
+     "is_project": true
+    }
+   ],
+   "price": 3520000,
+   "prices": {
+    "nhom-5": 3520000,
+    "1-2": 5600000,
+    "1-1": 8480000
+   }
+  },
+  {
+   "code": "12.4",
+   "slug": "lop-12-portfolio-dinh-huong-nganh",
+   "name": "Portfolio & Định hướng ngành",
+   "grade": 12,
+   "level": 3,
+   "kind": "van-dung",
+   "kind_label": "Vận dụng",
+   "track": "du-an",
+   "track_label": "Dự án cuối cấp",
+   "sessions": 10,
+   "sessions_note": "10",
+   "prerequisite": "Đã có ít nhất 3 project",
+   "prerequisite_slugs": [],
+   "recommended": "",
+   "objective": "Chọn ngành, làm hồ sơ năng lực cho xét tuyển, du học, học bổng: GitHub, case study, website portfolio, CV, phỏng vấn.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Hồ sơ GitHub"
+    },
+    {
+     "no": 2,
+     "name": "Website portfolio"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Các ngành CNTT, AI, dữ liệu; công việc thật của từng ngành",
+     "practice": "Bản đồ ngành nghề, chọn 2 hướng",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Trường, chương trình đào tạo, phương thức xét tuyển",
+     "practice": "So sánh 3 trường theo tiêu chí của mình",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "GitHub: README rõ ràng, sắp xếp repo",
+     "practice": "Dọn lại các repo cũ",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "🛠️ Project ①: Hồ sơ GitHub",
+     "practice": "Trang hồ sơ GitHub hoàn chỉnh",
+     "is_project": true
+    },
+    {
+     "no": "5",
+     "content": "Viết case study: vấn đề, cách làm, kết quả",
+     "practice": "Case study cho dự án tốt nhất",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "Ảnh chụp màn hình và video demo ngắn",
+     "practice": "Quay video demo 60 giây",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "🛠️ Project ②: Website portfolio – nội dung",
+     "practice": "Trang giới thiệu, dự án, liên hệ",
+     "is_project": true
+    },
+    {
+     "no": "8",
+     "content": "🛠️ Project ② (tiếp) – đưa lên mạng",
+     "practice": "Website portfolio có địa chỉ riêng",
+     "is_project": true
+    },
+    {
+     "no": "9",
+     "content": "CV và bài luận cá nhân",
+     "practice": "CV 1 trang, dàn ý bài luận",
+     "is_project": false
+    },
+    {
+     "no": "10",
+     "content": "Phỏng vấn thử",
+     "practice": "Phỏng vấn với giáo viên, nhận góp ý",
+     "is_project": false
+    }
+   ],
+   "price": 2200000,
+   "prices": {
+    "nhom-5": 2200000,
+    "1-2": 3500000,
+    "1-1": 5300000
+   }
+  },
+  {
+   "code": "12.5",
+   "slug": "lop-12-luyen-thi-tin-hoc-thpt",
+   "name": "Luyện thi Tin học THPT",
+   "grade": 12,
+   "level": 3,
+   "kind": "luyen-thi",
+   "kind_label": "Luyện thi",
+   "track": "luyen-thi",
+   "track_label": "Luyện thi",
+   "sessions": 16,
+   "sessions_note": "16",
+   "prerequisite": "Python Cơ bản 1",
+   "prerequisite_slugs": [
+    "lop-6-python-co-ban-1"
+   ],
+   "recommended": "",
+   "objective": "Ôn thi tốt nghiệp môn Tin học.",
+   "projects": [
+    {
+     "no": 1,
+     "name": "Đề theo chủ đề"
+    },
+    {
+     "no": 2,
+     "name": "Đề tổng hợp"
+    },
+    {
+     "no": 3,
+     "name": "Thi thử"
+    }
+   ],
+   "schedule": [
+    {
+     "no": "1",
+     "content": "Cấu trúc đề thi; lộ trình ôn",
+     "practice": "Làm thử đề minh họa",
+     "is_project": false
+    },
+    {
+     "no": "2",
+     "content": "Máy tính và xã hội tri thức; mạng máy tính, Internet",
+     "practice": "Câu hỏi theo chủ đề",
+     "is_project": false
+    },
+    {
+     "no": "3",
+     "content": "Đạo đức, pháp luật, văn hóa trong môi trường số",
+     "practice": "Câu hỏi theo chủ đề",
+     "is_project": false
+    },
+    {
+     "no": "4",
+     "content": "🛠️ Project ①: Đề theo chủ đề – phần chung",
+     "practice": "Làm đề + chữa",
+     "is_project": true
+    },
+    {
+     "no": "5",
+     "content": "Python: kiểu dữ liệu, điều kiện, vòng lặp",
+     "practice": "Bài tập đọc code",
+     "is_project": false
+    },
+    {
+     "no": "6",
+     "content": "Python: list, chuỗi, hàm",
+     "practice": "Bài tập đọc code",
+     "is_project": false
+    },
+    {
+     "no": "7",
+     "content": "Thuật toán sắp xếp, tìm kiếm; độ phức tạp",
+     "practice": "Bài tập",
+     "is_project": false
+    },
+    {
+     "no": "8",
+     "content": "🛠️ Project ①: Đề theo chủ đề – Python & thuật toán",
+     "practice": "Làm đề + chữa",
+     "is_project": true
+    },
+    {
+     "no": "9",
+     "content": "Cơ sở dữ liệu; SQL cơ bản",
+     "practice": "Bài tập",
+     "is_project": false
+    },
+    {
+     "no": "10",
+     "content": "Thiết kế web (HTML/CSS); ứng dụng tin học",
+     "practice": "Bài tập",
+     "is_project": false
+    },
+    {
+     "no": "11",
+     "content": "Mạng; an toàn thông tin",
+     "practice": "Bài tập",
+     "is_project": false
+    },
+    {
+     "no": "12",
+     "content": "🛠️ Project ②: Đề tổng hợp 1",
+     "practice": "Làm đề + chữa",
+     "is_project": true
+    },
+    {
+     "no": "13",
+     "content": "🛠️ Project ②: Đề tổng hợp 2",
+     "practice": "Làm đề + chữa",
+     "is_project": true
+    },
+    {
+     "no": "14",
+     "content": "🛠️ Project ③: Thi thử 1",
+     "practice": "Thi có tính giờ",
+     "is_project": true
+    },
+    {
+     "no": "15",
+     "content": "🛠️ Project ③: Thi thử 2",
+     "practice": "Thi có tính giờ",
+     "is_project": true
+    },
+    {
+     "no": "16",
+     "content": "Chữa đề; mẹo làm bài",
+     "practice": "Tổng kết",
+     "is_project": false
+    }
+   ],
+   "price": 3520000,
+   "prices": {
+    "nhom-5": 3520000,
+    "1-2": 5600000,
+    "1-1": 8480000
+   }
+  }
+ ]
+}
