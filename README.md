@@ -30,6 +30,8 @@ Biến môi trường: xem `backend/.env.example` và `frontend/.env.example`.
 
 ## Deploy (Cloudflare Pages + Web3Forms)
 
+Đang chạy tại https://genco-academy.pages.dev (dự án Cloudflare Pages `genco-academy`).
+
 Cloudflare Pages → Create → Pages → Connect to Git → chọn repo, rồi đặt:
 - Root directory: `frontend` · Build command: `npm run build` · Output: `build/client`
 - Biến môi trường: `VITE_WEB3FORMS_KEY` (key từ web3forms.com, đăng ký đến email nhận lead), `VITE_SITE_URL` (domain thật, để có sitemap)
@@ -47,10 +49,11 @@ Mỗi lần push lên `main`, Cloudflare tự build lại. Sửa nội dung khó
 - [x] SEO: title/description riêng, Open Graph, JSON-LD (EducationalOrganization, Course), robots.txt, sitemap.xml (khi có domain)
 
 - [x] Ba kiểu lớp (tiêu chuẩn tối đa 5 bạn, 1 kèm 2, 1 kèm 1) với giá riêng: bảng học phí, trang khóa, form đăng ký
+- [x] Deploy: https://genco-academy.pages.dev (Cloudflare Pages, tự build khi push `main`); form đăng ký gửi qua Web3Forms về email
 - [x] Kiểm tra thiết kế bằng gate của skill (3 lượt; còn 14 mục mở, xem progress.md)
 
 ### In Progress
-- [ ] Deploy frontend lên Cloudflare Pages; form đăng ký gửi qua Web3Forms (về email), chưa deploy backend
+- [ ] (chưa có)
 
 ### Remaining
 - [ ] Thông tin thật: SĐT, Zalo, địa chỉ, học phí thật, ảnh thật của lớp học
